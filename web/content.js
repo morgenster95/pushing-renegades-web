@@ -1,5 +1,5 @@
 /*
-  OBSAH WEBU PUSHING RENEGADES
+  OBSAH WEBU PUSH RENEGADES
   ============================
   Tady se mění všechny texty, sportovci a fotky. Kód stránky (app.js) není potřeba upravovat.
 
@@ -478,7 +478,7 @@ window.CONTENT = {
           { label: '2027', title: { cs: 'Matterhorn', en: 'Matterhorn' }, detail: { cs: '4 478 m · Walliské Alpy', en: '4,478 m · Pennine Alps' } },
           { label: '2027', title: { cs: 'Mont Blanc', en: 'Mont Blanc' }, detail: { cs: '4 806 m · nejvyšší hora Alp', en: '4,806 m · the highest peak of the Alps' } },
           { label: { cs: 'DÁL', en: 'NEXT' }, title: { cs: 'Aconcagua a Ama Dablam', en: 'Aconcagua and Ama Dablam' }, detail: { cs: 'Výška, technika a zkušenosti pro velkou expedici.', en: 'Altitude, technique and experience for the big expedition.' } },
-          { label: { cs: 'SEN', en: 'DREAM' }, title: { cs: 'K2', en: 'K2' }, detail: { cs: '8 611 m · hora hor. Projekt Pushing Renegades.', en: '8,611 m · the mountain of mountains. A Pushing Renegades project.' } }
+          { label: { cs: 'SEN', en: 'DREAM' }, title: { cs: 'K2', en: 'K2' }, detail: { cs: '8 611 m · hora hor. Projekt Push Renegades.', en: '8,611 m · the mountain of mountains. A Push Renegades project.' } }
         ]
       },
       partnerOffer: {
@@ -531,7 +531,7 @@ window.CONTENT = {
   homeAthletes: ['jana-svecova', 'patrik-vebr', 'tomas-stverak', 'tereza-siruckova', 'barbora-zavodnik', 'jakub-vana'],
 
   /* ---------- ZNAČKA ----------
-     logo        … soubor loga agentury (SVG). null = zobrazí se textový nápis PUSHING RENEGADES.
+     logo        … soubor loga agentury (SVG). null = zobrazí se textový nápis PUSH RENEGADES.
      showDrafts  … true = mockupové texty a loga mají štítek MOCKUP. Před spuštěním přepnout na false
                    (a mockupy nahradit nebo smazat). Mockup se v datech značí draft: true.
      email       … obecný kontakt agentury (patička). Osobní kontakty sportovců a manažerů na web nedáváme.
@@ -604,12 +604,12 @@ window.CONTENT = {
         paragraphs: {
           cs: [
             'K2 není hora, na kterou se jde pro fotku z vrcholu. Je to zkouška trpělivosti, týmu a rozhodnutí, která se dělají v řídkém vzduchu a na hraně možností.',
-            'Projekt K2 je pro Pushing Renegades víc než expedice. Je to příběh dvou lidí, kteří si svou cestu vydřeli, a týmu, který jim pomáhá ji ukázat. Od přípravy přes aklimatizaci až po návrat domů.',
+            'Projekt K2 je pro Push Renegades víc než expedice. Je to příběh dvou lidí, kteří si svou cestu vydřeli, a týmu, který jim pomáhá ji ukázat. Od přípravy přes aklimatizaci až po návrat domů.',
             'Celou cestu zachytíme na video a otevřeme ji partnerům, kteří chtějí být součástí něčeho skutečného.'
           ],
           en: [
             'K2 is not a mountain you climb for a summit selfie. It tests patience, the team and decisions made in thin air, right at the edge of what is possible.',
-            'For Pushing Renegades, K2 is more than an expedition. It is the story of two people who earned their own path, and of a team that helps them show it. From preparation and acclimatisation all the way back home.',
+            'For Push Renegades, K2 is more than an expedition. It is the story of two people who earned their own path, and of a team that helps them show it. From preparation and acclimatisation all the way back home.',
             'We will capture the whole journey on film and open it to partners who want to be part of something real.'
           ]
         },
@@ -737,7 +737,7 @@ window.CONTENT = {
     }
   ],
 
-  /* ---------- PARTNEŘI PUSHING RENEGADES (hlavní stránka) ----------
+  /* ---------- PARTNEŘI PUSH RENEGADES (hlavní stránka) ----------
      Skupiny podle úrovně. Pořadí = pořadí na webu. Prázdná skupina se nezobrazí.
      items: [{ name, logo, url, color }] – logo podle pravidel v README (Loga partnerů).
   */
@@ -770,7 +770,7 @@ window.CONTENT = {
     title: { cs: 'PRO<br><em>MÉDIA.</em>', en: 'FOR THE<br><em>PRESS.</em>' },
     text: { cs: 'Tiskové zprávy, fotky ke stažení a kontakt pro novináře. Rozhovor se sportovcem domluvíme rychle.', en: 'Press releases, downloadable photos and a press contact. We arrange athlete interviews quickly.' },
     press: [
-      { date: '01/2027', draft: true, title: { cs: 'Startuje Pushing Renegades: sportovní PR pro ty, kdo jdou vlastní cestou', en: 'Pushing Renegades launches: sports PR for those who take their own path' }, text: { cs: 'Tisková zpráva ke spuštění projektu. Text doplníme.', en: 'Launch press release. Text to follow.' }, file: null }
+      { date: '01/2027', draft: true, title: { cs: 'Startuje Push Renegades: sportovní PR pro ty, kdo jdou vlastní cestou', en: 'Push Renegades launches: sports PR for those who take their own path' }, text: { cs: 'Tisková zpráva ke spuštění projektu. Text doplníme.', en: 'Launch press release. Text to follow.' }, file: null }
     ],
     contact: {
       draft: true,
@@ -780,13 +780,13 @@ window.CONTENT = {
     },
     kit: {
       items: {
-        cs: ['Logo Pushing Renegades (SVG, PNG)', 'Fotky sportovců v tiskové kvalitě', 'Medailonky sportovců', 'Úvodní spot'],
-        en: ['Pushing Renegades logo (SVG, PNG)', 'Athlete photos in print quality', 'Athlete bios', 'Launch film']
+        cs: ['Logo Push Renegades (SVG, PNG)', 'Fotky sportovců v tiskové kvalitě', 'Medailonky sportovců', 'Úvodní spot'],
+        en: ['Push Renegades logo (SVG, PNG)', 'Athlete photos in print quality', 'Athlete bios', 'Launch film']
       },
       file: null
     },
     faq: [
-      { draft: true, q: { cs: 'Co je Pushing Renegades?', en: 'What is Pushing Renegades?' }, a: { cs: 'Sportovní PR agentura. Zastupujeme sportovce, kteří jdou vlastní cestou, plánujeme jejich projekty, hledáme partnery a pomáháme jejich příběhům dostat se k lidem.', en: 'A sports PR agency. We represent athletes who take their own path, plan their projects, find partners and help their stories reach people.' } },
+      { draft: true, q: { cs: 'Co je Push Renegades?', en: 'What is Push Renegades?' }, a: { cs: 'Sportovní PR agentura. Zastupujeme sportovce, kteří jdou vlastní cestou, plánujeme jejich projekty, hledáme partnery a pomáháme jejich příběhům dostat se k lidem.', en: 'A sports PR agency. We represent athletes who take their own path, plan their projects, find partners and help their stories reach people.' } },
       { draft: true, q: { cs: 'Jak domluvit rozhovor se sportovcem?', en: 'How do I arrange an interview with an athlete?' }, a: { cs: 'Napište na mediální kontakt nebo přes formulář. Domluvíme termín i formu.', en: 'Write to the press contact or use the form. We will arrange the time and format.' } },
       { draft: true, q: { cs: 'Můžu použít fotky z webu?', en: 'Can I use photos from the website?' }, a: { cs: 'Pro média jsou fotky v press kitu. U každé uveďte autora podle popisku.', en: 'Photos for the media are in the press kit. Please credit the photographer as listed.' } },
       { draft: true, q: { cs: 'Jak se stát partnerem?', en: 'How do I become a partner?' }, a: { cs: 'Ozvěte se přes formulář. Připravíme nabídku na míru, ať jde o sportovce, projekt, nebo celou agenturu.', en: 'Get in touch via the form. We will prepare a tailored offer for an athlete, a project or the whole agency.' } },
@@ -814,11 +814,11 @@ window.CONTENT = {
       paragraphs: {
         cs: [
           'Ne každý silný příběh je slyšet. Někdy se odehrává vysoko ve stěně. Někdy na posledních kilometrech v dešti. A někdy roky předtím, než přijde první velký výsledek.',
-          'Jsme Pushing Renegades. Sportovní PR agentura pro lidi, kteří jdou vlastní cestou. Pomáháme jejich výkonům získat pozornost a budujeme partnerství, která mají smysl pro sportovce i značky.'
+          'Jsme Push Renegades. Sportovní PR agentura pro lidi, kteří jdou vlastní cestou. Pomáháme jejich výkonům získat pozornost a budujeme partnerství, která mají smysl pro sportovce i značky.'
         ],
         en: [
           'Not every powerful story gets heard. Some happen high on a rock face. Some in the final kilometres in the rain. And some begin years before the first big result.',
-          'We are Pushing Renegades. A sports PR agency for people who take their own path. We help their achievements earn attention and build partnerships that matter to athletes and brands.'
+          'We are Push Renegades. A sports PR agency for people who take their own path. We help their achievements earn attention and build partnerships that matter to athletes and brands.'
         ]
       }
     },
@@ -881,8 +881,8 @@ window.CONTENT = {
   roster: {
     title: { cs: 'VLASTNÍ CESTY.<br><em>JEDEN TÝM.</em>', en: 'INDIVIDUAL PATHS.<br><em>ONE TEAM.</em>' },
     text: {
-      cs: 'Poznej všechny sportovce Pushing Renegades. Každý má svůj příběh. Společně mu dáváme sílu být slyšet.',
-      en: 'Meet the Pushing Renegades athletes. Each has a story. Together, we help it be heard.'
+      cs: 'Poznej všechny sportovce Push Renegades. Každý má svůj příběh. Společně mu dáváme sílu být slyšet.',
+      en: 'Meet the Push Renegades athletes. Each has a story. Together, we help it be heard.'
     }
   },
 
@@ -898,7 +898,7 @@ window.CONTENT = {
   /* ---------- PATIČKA ---------- */
   footer: {
     claim: { cs: 'Sportovní PR agentura pro sportovce, kteří jdou vlastní cestou. Zastupujeme je, plánujeme projekty a propojujeme je se značkami.', en: 'A sports PR agency for athletes who take their own path. We represent them, plan projects and connect them with brands.' },
-    left: 'PUSHING RENEGADES / WE PUSH RENEGADES.',
+    left: 'PUSH RENEGADES / WE PUSH RENEGADES.',
     right: { cs: 'SPORTOVNÍ PR VLASTNÍ CESTOU', en: 'SPORTS PR OUR OWN WAY' }
   }
 };

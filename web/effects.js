@@ -173,7 +173,7 @@ function initDust(stage) {
   pásky napne a roztrhne, nadpis pod nimi se rozsvítí. Po odscrollování se pásky znovu natáhnou.
 */
 function initFinishLine(el) {
-  const label = 'FINISH LINE ↗ PUSHING RENEGADES ↗ ';
+  const label = 'FINISH LINE ↗ PUSH RENEGADES ↗ ';
   const tapes = [
     { top: 8, rot: -4 },
     { top: 42, rot: 2.5 },

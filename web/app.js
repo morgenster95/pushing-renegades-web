@@ -39,7 +39,7 @@ const anyIllustrative = list => list.some(a => a.illustrative);
 
 /* ---------- navigace ---------- */
 // Logo agentury: brand.logo (SVG) v content.js, jinak textový nápis.
-const wordmark = () => `<a class="wordmark${C.brand && C.brand.logo ? ' has-logo' : ''}" href="${url()}" aria-label="Pushing Renegades — ${t('úvod', 'home')}">${C.brand && C.brand.logo ? `<img class="brand-logo" src="${C.brand.logo}" alt="Pushing Renegades">` : 'PUSHING<br>RENEGADES<b>↗</b>'}</a>`;
+const wordmark = () => `<a class="wordmark${C.brand && C.brand.logo ? ' has-logo' : ''}" href="${url()}" aria-label="Push Renegades — ${t('úvod', 'home')}">${C.brand && C.brand.logo ? `<img class="brand-logo" src="${C.brand.logo}" alt="Push Renegades">` : 'PUSH<br>RENEGADES<b>↗</b>'}</a>`;
 function nav() {
   const links = `<a href="${rosterUrl()}">${t('Sportovci', 'Athletes')}</a><a href="${url(-1, 'projects')}">${t('Projekty', 'Projects')}</a><a href="${url(-1, 'services')}">${t('Co děláme', 'What we do')}</a><a href="${pageUrl('media')}">${t('Média', 'Press')}</a>`;
   return `<header class="site-nav">
@@ -130,7 +130,7 @@ function home() {
   const news = has(C.news) ? newsSection(C.news.slice(0, 4), `${num()} / ${t('Aktuality', 'News')}`) : '';
   return `${hero()}
   <section id="approach" class="section manifesto">
-    <div><span class="eyebrow">${num()} / ${L(h.stance.eyebrow)}</span><div class="pr-stamp">PR<span>↗</span></div><p class="pr-lines">PUBLIC RELATIONS<br>PERSONAL RECORDS<br>PUSHING RENEGADES</p></div>
+    <div><span class="eyebrow">${num()} / ${L(h.stance.eyebrow)}</span><div class="pr-stamp">PR<span>↗</span></div><p class="pr-lines">PUBLIC RELATIONS<br>PERSONAL RECORDS<br>PUSH RENEGADES</p></div>
     <div><div class="finish-line"><h2 class="finish-title">${L(h.stance.title).split('<br>').map((line, i) => `<span style="--i:${i}">${line}</span>`).join('')}</h2></div>${L(h.stance.paragraphs).map(p => `<p>${p}</p>`).join('')}${pillars}</div>
   </section>
   ${C.film ? filmBand(C.film, 'home') : ''}
@@ -514,7 +514,7 @@ function render() {
   cleanupMotion();
   document.body.classList.toggle('motion-off', motionOff);
   document.documentElement.lang = lang;
-  document.title = `${athlete >= 0 ? athletes[athlete].name + ' — ' : project >= 0 ? projects[project].title + ' — ' : page === 'athletes' ? t('Sportovci — ', 'Athletes — ') : page === 'media' ? t('Média — ', 'Press — ') : ''}Pushing Renegades`;
+  document.title = `${athlete >= 0 ? athletes[athlete].name + ' — ' : project >= 0 ? projects[project].title + ' — ' : page === 'athletes' ? t('Sportovci — ', 'Athletes — ') : page === 'media' ? t('Média — ', 'Press — ') : ''}Push Renegades`;
   const main = numbered(athlete >= 0 ? profile(athlete) : project >= 0 ? projectPage(project) : page === 'athletes' ? rosterPage() : page === 'media' && C.media ? mediaPage() : home());
   document.getElementById('app').innerHTML = nav() + `<main>${main}</main>` + footer();
   initLogos();
@@ -567,7 +567,7 @@ document.addEventListener('click', e => {
     const f = a.dataset.film === 'project' && project >= 0 ? projects[project].video : C.film;
     const vertical = f.videoVertical && window.matchMedia('(max-width: 600px)').matches;
     const src = vertical ? f.videoVertical : f.video || f.videoVertical;
-    if (src) show(`<div class="video-frame${vertical ? ' is-vertical' : ''}"><iframe src="${src}" title="Video — Pushing Renegades" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`);
+    if (src) show(`<div class="video-frame${vertical ? ' is-vertical' : ''}"><iframe src="${src}" title="Video — Push Renegades" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`);
     else show(`<small>VIDEO</small><h2 style="margin-top:25px">${t('Premiéra<br>se blíží.', 'Premiere<br>is coming.')}</h2><p>${L(f.premiere) || t('Video připravujeme.', 'The video is coming soon.')}</p>`);
   }
   if (action === 'credits') show(`<h2>${t('Fotografie', 'Photography')}</h2><p>${t('Fotografie sportovců pocházejí z jejich archivů a od fotografů jednotlivých závodů. Krajinné fotografie: Unsplash.', 'Athlete photographs come from the athletes’ own archives and race photographers. Landscape photography: Unsplash.')}</p><p><a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash ↗</a></p>`);

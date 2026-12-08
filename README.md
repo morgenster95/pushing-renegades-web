@@ -1,4 +1,4 @@
-# Pushing Renegades — web
+# Push Renegades — web
 
 Statický web (HTML/CSS/JS), bez buildu. Vše, co se nasazuje, je ve složce `web/`.
 
@@ -58,7 +58,7 @@ Před spuštěním: nahradit skutečným obsahem a `brand.showDrafts` přepnout 
 
 ### Partneři, video
 Partneři jsou na třech místech a každé má svá loga:
-- **Pushing Renegades** (hlavní stránka): `partners.tiers` – generální partner / partneři / mediální partneři.
+- **Push Renegades** (hlavní stránka): `partners.tiers` – generální partner / partneři / mediální partneři.
 - **Projekt**: `projects[].partners` – stejné skupiny.
 - **Sportovec**: `athletes[].partners` – každý má vlastní partnery a sponzory, `tier: 'main' | 'partner' | 'media'`.
 
@@ -80,7 +80,7 @@ Aby loga vypadala stejně dobře na mobilu i na velké obrazovce, platí pro vš
 | **Odkaz** | URL webu značky (volitelné) – logo pak bude klikací. |
 
 **Kam soubor uložit:**
-- partneři Pushing Renegades a projektů: `web/assets/partneri/<nazev>.svg`
+- partneři Push Renegades a projektů: `web/assets/partneri/<nazev>.svg`
 - partneři sportovce: `web/assets/athletes/<slug>/partneri/<nazev>.svg`
 
 **Zápis v `content.js`:** `{ name: 'Název značky', logo: 'assets/partneri/nazev.svg', url: 'https://…' }`.
@@ -92,7 +92,7 @@ Plnobarevné logo, které nemá být převedené na bílou: přidej `color: true
 **Velikost na webu:** generální partner je samostatně a největší (cca 76 px na výšku, mobil 56 px), partneři v mřížce
 (44 px / 36 px), mediální partneři nejmenší (32 px / 28 px). Rámečky mají pevnou výšku, takže se nic nerozhodí.
 
-## Logo Pushing Renegades
+## Logo Push Renegades
 Až bude hotové: uložit jako `web/assets/logo.svg` (bílá / světlá verze pro tmavé pozadí, bez podkladu)
 a v `content.js` nastavit `brand.logo: 'assets/logo.svg'`. Zobrazí se v menu i v patičce místo textového nápisu.
 

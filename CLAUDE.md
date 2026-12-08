@@ -1,6 +1,6 @@
-# Pushing Renegades – web
+# Push Renegades – web
 
-Web sportovní PR agentury Pushing Renegades. Statický web (HTML/CSS/JS), bez buildu a bez npm.
+Web sportovní PR agentury Push Renegades. Statický web (HTML/CSS/JS), bez buildu a bez npm.
 Komunikace s uživatelem česky.
 
 - **Repo:** https://github.com/morgenster95/pushing-renegades-web (veřejné)
@@ -26,7 +26,7 @@ Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?pro
 ## Rozhodnutí (dodržovat)
 
 - **Vizuál:** jen směr *RAW / Break the Frame* (tmavá `#171817` + acid žlutá `#edff38`, Barlow Condensed / DM Sans / IBM Plex Mono). Ostatní koncepty, palety a přepínače byly odstraněny – nevracet.
-- **Název:** Pushing Renegades. „We Push Renegades“ jen občas jako claim. Je to sportovní PR agentura (s.r.o. ve vzniku).
+- **Název:** Push Renegades (dříve „Pushing Renegades“ – přejmenováno 12/2026, repo a e-mailové domény zatím beze změny). „We Push Renegades“ jen občas jako claim. Je to sportovní PR agentura (s.r.o. ve vzniku).
 - **Sportovci:** Jana Švecová, Patrik Vebr, Tomáš Štverák, Tereza Širůčková, Barbora Závodník, Jakub „House“ Váňa (youtuber HouseBox, tým K2 – propojený s projektem `k2`). Další (Tomáš Petreček…) přidávat až s dodanými podklady. Agostino, Procházka, Ondra nejsou potvrzení – nezveřejňovat.
 - **Projekty** (K2, film Rekord, Tracking s Pavlem Paloncým) mají vlastní podstránky na šabloně profilu. Nové projekty jen přidat do `projects` v content.js.
 - **Partneři** jsou zvlášť pro agenturu (HP), pro každý projekt a pro každého sportovce – každý má jiná loga. Pravidla pro dodávání log jsou v README (SVG, průhledné, bez podkladu; web je zobrazuje jednobarevně bíle a dorovnává velikost podle poměru stran). Mixit, Alza, HUDY, Leki, Česká spořitelna, Shoptet jsou zatím jen záměry – nezobrazovat jejich loga bez podpisu.
