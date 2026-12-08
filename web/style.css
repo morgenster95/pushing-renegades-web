@@ -3180,3 +3180,16 @@ footer.site-footer {
     font-size: 28px;
   }
 }
+
+/* 5 sportovců: 3 karty nahoře, 2 větší dole */
+@media (min-width: 1001px) {
+  .athletes:has(> .athlete:nth-child(5):last-child) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .athletes:has(> .athlete:nth-child(5):last-child) > .athlete {
+    grid-column: span 2;
+  }
+  .athletes:has(> .athlete:nth-child(5):last-child) > .athlete:nth-child(n+4) {
+    grid-column: span 3;
+  }
+}

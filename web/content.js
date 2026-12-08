@@ -364,6 +364,73 @@ window.CONTENT = {
         { src: 'assets/athletes/tereza-siruckova/gallery-5.webp', alt: { cs: 'Skalní lezení s lanem', en: 'Rope climbing on rock' } },
         { src: 'assets/athletes/tereza-siruckova/gallery-6.webp', alt: { cs: 'Tereza Širůčková v kvalifikaci', en: 'Tereza Širůčková in qualification' } }
       ]
+    },
+    {
+      slug: 'barbora-zavodnik',
+      name: 'Barbora Závodník',
+      accent: '#2ee6a8',
+      sport: { cs: 'Trailový běh', en: 'Trail running' },
+      tagline: { cs: 'Česká trailová běžkyně a máma z Opavy. Letos dvojitá nominace na finále UTMB World Series – CCC.', en: 'Czech trail runner and mum from Opava. This year a double qualification for the UTMB World Series Finals – CCC.' },
+      hero: { word: 'CCC', background: 'assets/athletes/barbora-zavodnik/hero.webp', cutout: 'assets/athletes/barbora-zavodnik/cutout.webp' },
+      photo: 'assets/athletes/barbora-zavodnik/portrait.webp',
+      cardPhoto: 'assets/athletes/barbora-zavodnik/card.webp',
+      stats: [
+        { value: '2.', label: { cs: 'Puglia by UTMB · 85 km · 2026', en: 'Puglia by UTMB · 85 km · 2026' } },
+        { value: '707', label: { cs: 'UTMB index · TOP 10 žen v ČR', en: 'UTMB index · TOP 10 Czech women' } },
+        { value: '2×', label: { cs: 'nominace na finále CCC', en: 'qualified for the CCC final' } }
+      ],
+      story: {
+        title: { cs: 'Od Rychlebského půlmaratonu k finále UTMB.', en: 'From the Rychleby Half Marathon to the UTMB Finals.' },
+        paragraphs: {
+          cs: [
+            'Pocházím z Opavy a sport i příroda jsou součástí mého života už od dětství. S během a atletikou jsem začala na sportovní základní škole, kde jsem se postupně zaměřila na běžecké disciplíny.',
+            'Cestu k trailovému běhání jsem si našla teprve před dvěma lety. Mým prvním trailovým závodem byl Rychlebský půlmaraton, kde se zrodila moje láska k horskému běhání. Prvním velkým ultratrailem byla Beskydská sedmička. Právě ta mi definitivně potvrdila, že se chci vydat cestou trailového běhání.',
+            'Od začátku roku 2026 trénuji systematicky. Vedle sportu pracuji a v neposlední řadě jsem maminkou. Mým snem je živit se během, umisťovat se na předních příčkách v mezinárodní konkurenci, reprezentovat naši krásnou zemi a předávat ostatním radost z pohybu.'
+          ],
+          en: [
+            'I’m from Opava and sport and nature have been part of my life since childhood. I started running and athletics at a sports primary school, where I gradually focused on running events.',
+            'I found trail running only two years ago. My first trail race was the Rychleby Half Marathon, where my love for mountain running was born. My first big ultra was the Beskydy Seven, and it convinced me for good that trail running is my path.',
+            'I’ve been training systematically since the start of 2026. Alongside sport I work and, last but not least, I’m a mum. My dream is to make a living from running, finish at the front in international competition, represent our beautiful country and share the joy of movement with others.'
+          ]
+        },
+        quote: { cs: 'S nadsázkou: profesionální hobby běžkyně.', en: 'Half-joking: a professional hobby runner.' }
+      },
+      achievements: [
+        { value: '2.', title: { cs: 'Puglia by UTMB', en: 'Puglia by UTMB' }, detail: { cs: '2026 · 85 km', en: '2026 · 85 km' } },
+        { value: '4.', title: { cs: 'Chianti Ultra Trail by UTMB', en: 'Chianti Ultra Trail by UTMB' }, detail: { cs: '2026 · 75 km', en: '2026 · 75 km' } },
+        { value: '1.', title: { cs: 'BUT short', en: 'BUT short' }, detail: { cs: '2026 · 34 km', en: '2026 · 34 km' } },
+        { value: '2×', icon: 'streak', title: { cs: 'Ladermon Trail · 1. místo', en: 'Ladermon Trail · 1st place' }, detail: { cs: '2025, 2026 · 30 km', en: '2025, 2026 · 30 km' } },
+        { value: '1.', title: { cs: 'Valašský Hrb', en: 'Valašský Hrb' }, detail: { cs: '2025 · 30 km · v roce 2026 3. místo na 20 km', en: '2025 · 30 km · 3rd on the 20 km in 2026' } },
+        { value: '5.', title: { cs: 'Beskydská sedmička', en: 'Beskydy Seven' }, detail: { cs: '2025 · 100 km', en: '2025 · 100 km' } },
+        { value: '8.', title: { cs: 'Mallorca by UTMB', en: 'Mallorca by UTMB' }, detail: { cs: '2025 · 104 km', en: '2025 · 104 km' } },
+        { value: 'TOP 10', icon: 'star', title: { cs: 'Každý závod', en: 'Every race' }, detail: { cs: 'Všechny závody, které běžela, dokončila v TOP 10.', en: 'She has finished every race she has run in the TOP 10.' } }
+      ],
+      goals: {
+        title: { cs: 'Sezona 2027:<br>směr Chamonix.', en: 'Season 2027:<br>heading for Chamonix.' },
+        intro: { cs: 'Podle UTMB indexu (707 bodů) patří mezi TOP 10 žen v ČR a ve své kategorii 20–34 let do TOP 5. Cílem je stát se profesionální sportovkyní a neustále posouvat vlastní limity.', en: 'With a UTMB index of 707 she is among the TOP 10 Czech women and TOP 5 in her 20–34 category. The goal: become a professional athlete and keep pushing her own limits.' },
+        items: [
+          { label: '75 km', title: { cs: 'Chianti Ultra Trail by UTMB', en: 'Chianti Ultra Trail by UTMB' }, detail: { cs: 'Návrat na závod, kde letos doběhla čtvrtá.', en: 'Back to the race where she finished fourth this year.' } },
+          { label: 'SKY', title: { cs: 'Ještěd SkyRace', en: 'Ještěd SkyRace' }, detail: { cs: 'Domácí skyrunning.', en: 'Skyrunning at home.' } },
+          { label: '67 km', title: { cs: 'Lysohorský Ultra Trail', en: 'Lysohorský Ultra Trail' }, detail: { cs: 'Beskydy.', en: 'The Beskydy mountains.' } },
+          { label: '50 km', title: { cs: 'Lavaredo by UTMB', en: 'Lavaredo by UTMB' }, detail: { cs: 'Dolomity.', en: 'The Dolomites.' } },
+          { label: '100 km', title: { cs: 'CCC · finále UTMB, Chamonix', en: 'CCC · UTMB Finals, Chamonix' }, detail: { cs: 'Vrchol sezony: finále UTMB World Series.', en: 'The season’s peak: the UTMB World Series Finals.' } }
+        ]
+      },
+      socials: [],
+      partners: [
+        { name: 'Hlavní partner', tier: 'main', draft: true },
+        { name: 'Partner', draft: true },
+        { name: 'Partner', draft: true },
+        { name: 'Partner', draft: true }
+      ],
+      gallery: [
+        { src: 'assets/athletes/barbora-zavodnik/gallery-1.webp', alt: { cs: 'Barbora Závodník v závodě', en: 'Barbora Závodník racing' } },
+        { src: 'assets/athletes/barbora-zavodnik/gallery-2.webp', alt: { cs: 'Běh po lesní stezce', en: 'Running a forest trail' } },
+        { src: 'assets/athletes/barbora-zavodnik/gallery-3.webp', alt: { cs: 'Barbora Závodník na tréninku', en: 'Barbora Závodník training' } },
+        { src: 'assets/athletes/barbora-zavodnik/gallery-4.webp', alt: { cs: 'Radost na trati', en: 'Joy on the course' } },
+        { src: 'assets/athletes/barbora-zavodnik/gallery-5.webp', alt: { cs: 'Před startem závodu', en: 'Before the start' } },
+        { src: 'assets/athletes/barbora-zavodnik/gallery-6.webp', alt: { cs: 'Detail běhu v terénu', en: 'Trail running detail' } }
+      ]
     }
   ],
 
@@ -375,11 +442,12 @@ window.CONTENT = {
     { athlete: 'jana-svecova', title: 'JANA „CLIMBING JANE“ ŠVECOVÁ' },
     { athlete: 'patrik-vebr', title: 'PATRIK VEBR' },
     { athlete: 'tomas-stverak', title: 'TOMÁŠ ŠTVERÁK' },
-    { athlete: 'tereza-siruckova', title: 'TEREZA ŠIRŮČKOVÁ' }
+    { athlete: 'tereza-siruckova', title: 'TEREZA ŠIRŮČKOVÁ' },
+    { athlete: 'barbora-zavodnik', title: 'BARBORA ZÁVODNÍK' }
   ],
 
   /* Sportovci zobrazení na hlavní stránce v sekci „The Renegades“ (slugy, v tomto pořadí). */
-  homeAthletes: ['jana-svecova', 'patrik-vebr', 'tomas-stverak', 'tereza-siruckova'],
+  homeAthletes: ['jana-svecova', 'patrik-vebr', 'tomas-stverak', 'tereza-siruckova', 'barbora-zavodnik'],
 
   /* ---------- ZNAČKA ----------
      logo        … soubor loga agentury (SVG). null = zobrazí se textový nápis PUSHING RENEGADES.
