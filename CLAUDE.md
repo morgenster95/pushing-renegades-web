@@ -54,7 +54,7 @@ Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?pro
 - Loga partnerů sportovců (Jana má v prezentaci jen jako obrázek) a případně YouTube video Jany.
 - Výřezy Tomáše (362×1012 px) a Terezy (414×1087 px, z prezentace) jsou malé – při dodání většího vyměnit.
 - Tereza: Instagram 3 029 sledujících přečteno ze screenshotu v prezentaci – ověřit. Manažer Jan Verner (kontakty z prezentace na web nedávat).
-- Barbora: chybí Instagram/Strava, nabídka pro partnery (`partnerOffer`) a skuteční partneři. Výřez postavy vyroben přes rembg z fotky – při dodání lepšího vyměnit.
+- Barbora: chybí Instagram/Strava, nabídka pro partnery (`partnerOffer`) a skuteční partneři. Výřez postavy (detail do pasu, fotka „Humility“) vyroben přes rembg.
 - Jakub: výřez (415×801 px, rembg z fotky na kamenném poli) je malý – vyměnit za větší. Partneři Lego a Mixit (z dotazníku) zatím nezobrazovat bez podkladů/souhlasu; chybí statistiky sítí a info o právech k fotkám. Úspěch Triglav doplněn podle fotky (bez roku).
 - Favicon a OG náhled pro sdílení.
 - Logo agentury (`brand.logo`), úvodní spot (`film.video` + `videoVertical`, premiéra leden 2027), teaser filmu Rekord.
