@@ -3193,3 +3193,14 @@ footer.site-footer {
     grid-column: span 3;
   }
 }
+
+/* Úspěchy: neúplný poslední řádek se roztáhne, aby v mřížce nezůstala prázdná šedá pole */
+@media (min-width: 1001px) {
+  .achievement-grid > li:nth-child(4n+1):last-child { grid-column: span 4; }
+  .achievement-grid > li:nth-child(4n+1):nth-last-child(2),
+  .achievement-grid > li:nth-child(4n+1):nth-last-child(2) ~ li { grid-column: span 2; }
+  .achievement-grid > li:nth-child(4n+3):last-child { grid-column: span 2; }
+}
+@media (min-width: 601px) and (max-width: 1000px) {
+  .achievement-grid > li:nth-child(2n+1):last-child { grid-column: span 2; }
+}

@@ -27,16 +27,16 @@ Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?pro
 
 - **Vizuál:** jen směr *RAW / Break the Frame* (tmavá `#171817` + acid žlutá `#edff38`, Barlow Condensed / DM Sans / IBM Plex Mono). Ostatní koncepty, palety a přepínače byly odstraněny – nevracet.
 - **Název:** Pushing Renegades. „We Push Renegades“ jen občas jako claim. Je to sportovní PR agentura (s.r.o. ve vzniku).
-- **Sportovci:** Jana Švecová, Patrik Vebr, Tomáš Štverák, Tereza Širůčková, Barbora Závodník. Další (Jakub Váňa, Tomáš Petreček…) přidávat až s dodanými podklady. Agostino, Procházka, Ondra nejsou potvrzení – nezveřejňovat.
+- **Sportovci:** Jana Švecová, Patrik Vebr, Tomáš Štverák, Tereza Širůčková, Barbora Závodník, Jakub „House“ Váňa (youtuber HouseBox, tým K2 – propojený s projektem `k2`). Další (Tomáš Petreček…) přidávat až s dodanými podklady. Agostino, Procházka, Ondra nejsou potvrzení – nezveřejňovat.
 - **Projekty** (K2, film Rekord, Tracking s Pavlem Paloncým) mají vlastní podstránky na šabloně profilu. Nové projekty jen přidat do `projects` v content.js.
 - **Partneři** jsou zvlášť pro agenturu (HP), pro každý projekt a pro každého sportovce – každý má jiná loga. Pravidla pro dodávání log jsou v README (SVG, průhledné, bez podkladu; web je zobrazuje jednobarevně bíle a dorovnává velikost podle poměru stran). Mixit, Alza, HUDY, Leki, Česká spořitelna, Shoptet jsou zatím jen záměry – nezobrazovat jejich loga bez podpisu.
 - **Mockupy:** neověřené texty a loga mají `draft: true` → štítek MOCKUP (`brand.showDrafts`). Nevymýšlet fakta o skutečných lidech; mockup psát obecně.
 - **Design je hotový** – nové sekce skládat z existujících prvků (scéna, karty, časová osa, žlutý blok Pro partnery), nepřestavovat.
-- **Barva sportovce** (`accent` v content.js) se použije na jeho profilu a kartě: Jana `#ff4fa0`, Patrik `#ffd400`, Tomáš `#ff6a1a`, Tereza `#4fc8ff`, Barbora `#2ee6a8`. Karusel na hlavní stránce zůstává žlutý.
+- **Barva sportovce** (`accent` v content.js) se použije na jeho profilu a kartě: Jana `#ff4fa0`, Patrik `#ffd400`, Tomáš `#ff6a1a`, Tereza `#4fc8ff`, Barbora `#2ee6a8`, Jakub `#a98bff`. Karusel na hlavní stránce zůstává žlutý.
 - **Kontakty:** na web nedávat osobní telefony ani e-maily sportovců/manažerů. Poptávky jdou přes formulář agentury (předvyplní jméno sportovce).
 - **Profil sportovce** = scéna jako na HP (výřez postavy + velké slovo v barvě sportovce + prach), pod ní čísla (časomíra), Moje cesta (velká fotka vlevo, text vpravo), Úspěchy (karty s ikonami), Cíle, případně Mimo závody (charita), Pro partnery (zkrácená obchodní sekce), galerie 6 fotek, kontakt. Sekce bez dat se nezobrazí.
 - **Postavy ve scéně nesmí přesahovat rám fotky** (uživatel výslovně nechce). `.depth-stage { overflow: hidden }`, slidy jsou ploché (`transform-style: flat`), pořadí vrstev řídí z-index. Nevracet 3D `translateZ` – na mobilu pak postava překrývala text a na desktopu se ořezávala jména.
-- **Úspěchy:** ikona se vybírá automaticky (`achievementIcon` v app.js: medal/summit/flag/hold/time/finish/streak/star), lze přepsat `icon:` v content.js.
+- **Úspěchy:** neúplný poslední řádek mřížky se roztáhne (CSS na konci style.css), ikona se vybírá automaticky (`achievementIcon` v app.js: medal/summit/flag/hold/time/finish/streak/star), lze přepsat `icon:` v content.js.
 - **Animace** respektují `prefers-reduced-motion` a přepínač „Pohyb“ v patičce; prach se pauzuje mimo obrazovku.
 
 ## Jak na běžné změny
@@ -55,6 +55,7 @@ Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?pro
 - Výřezy Tomáše (362×1012 px) a Terezy (414×1087 px, z prezentace) jsou malé – při dodání většího vyměnit.
 - Tereza: Instagram 3 029 sledujících přečteno ze screenshotu v prezentaci – ověřit. Manažer Jan Verner (kontakty z prezentace na web nedávat).
 - Barbora: chybí Instagram/Strava, nabídka pro partnery (`partnerOffer`) a skuteční partneři. Výřez postavy vyroben přes rembg z fotky – při dodání lepšího vyměnit.
+- Jakub: výřez (415×801 px, rembg z fotky na kamenném poli) je malý – vyměnit za větší. Partneři Lego a Mixit (z dotazníku) zatím nezobrazovat bez podkladů/souhlasu; chybí statistiky sítí a info o právech k fotkám. Úspěch Triglav doplněn podle fotky (bez roku).
 - Favicon a OG náhled pro sdílení.
 - Logo agentury (`brand.logo`), úvodní spot (`film.video` + `videoVertical`, premiéra leden 2027), teaser filmu Rekord.
 - Texty od Honzy Vernera místo mockupů (mise/vize/filozofie, projekty, FAQ, tisková zpráva); prezentace K2 od Aničky.

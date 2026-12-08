@@ -431,6 +431,86 @@ window.CONTENT = {
         { src: 'assets/athletes/barbora-zavodnik/gallery-5.webp', alt: { cs: 'Před startem závodu', en: 'Before the start' } },
         { src: 'assets/athletes/barbora-zavodnik/gallery-6.webp', alt: { cs: 'Detail běhu v terénu', en: 'Trail running detail' } }
       ]
+    },
+    {
+      slug: 'jakub-vana',
+      name: 'Jakub Váňa',
+      nickname: 'House',
+      accent: '#a98bff',
+      sport: { cs: 'Alpinismus', en: 'Mountaineering' },
+      tagline: { cs: 'Herní youtuber, který vyměnil studio za hory. Od první ferraty ke Kilimandžáru a se snem jménem K2.', en: 'A gaming YouTuber who swapped the studio for the mountains. From his first via ferrata to Kilimanjaro, with a dream called K2.' },
+      hero: { word: 'K2', background: 'assets/athletes/jakub-vana/hero.webp', cutout: 'assets/athletes/jakub-vana/cutout.webp' },
+      photo: 'assets/athletes/jakub-vana/portrait.webp',
+      cardPhoto: 'assets/athletes/jakub-vana/card.webp',
+      stats: [
+        { value: '5 895 m', label: { cs: 'Kilimandžáro · 2025', en: 'Kilimanjaro · 2025' } },
+        { value: '1 mil.', label: { cs: 'odběratelů na YouTube', en: 'YouTube subscribers' } },
+        { value: '15 let', label: { cs: 'tvorby na YouTube', en: 'of YouTube creation' } }
+      ],
+      story: {
+        title: { cs: 'Ze studia<br>na třítisícovky.', en: 'From the studio<br>to the three-thousanders.' },
+        paragraphs: {
+          cs: [
+            'Posledních patnáct let se živím jako herní youtuber. To znamená, že hodně času trávím u počítače. Opravdu hodně. Ale čím déle jsem byl zavřený ve studiu, tím víc mě to táhlo ven. A tak jsem objevil hory – krásná, ale zároveň náročná místa.',
+            'Jako oslavu milionu odběratelů jsem vyrazil na dovolenou, o které jsem dlouho snil: Rakousko a ferraty. Tam to všechno začalo. Ta svoboda, připomínka našich limitů a touha zlepšovat se, abych se dostal dál – tam, kam běžný člověk jenom kouká zespodu.',
+            'Moje první třítisícovka byl Piz Boè. Vzal jsem si jen pláštěnku a tričko. Nahoře mrzlo a sněžilo, mrznul jsem i já a nadával si za nepřipravenost. Zároveň jsem se ale zamiloval do té surovosti přírody, nekomfortu a touhy být příště lépe připravený.'
+          ],
+          en: [
+            'For the last fifteen years I’ve made a living as a gaming YouTuber. That means a lot of time at the computer. A lot. But the longer I was shut in the studio, the more I wanted to get out. And so I discovered the mountains – beautiful and demanding places at the same time.',
+            'To celebrate a million subscribers I went on the holiday I had dreamed of for years: Austria and via ferratas. That’s where it all began. The freedom, the reminder of our limits and the urge to improve so I could get further – to places most people only look up at.',
+            'My first three-thousander was Piz Boè. I took just a rain jacket and a T-shirt. It was freezing and snowing at the top, I was freezing too and cursing myself for being unprepared. But I also fell in love with the rawness of nature, the discomfort and the drive to be better prepared next time.'
+          ]
+        },
+        quote: { cs: 'Ať už náš život vypadá jakkoliv, vždycky ho můžeme změnit.', en: 'Whatever our life looks like, we can always change it.' }
+      },
+      achievements: [
+        { value: '5 895 m', icon: 'summit', title: { cs: 'Kilimandžáro', en: 'Kilimanjaro' }, detail: { cs: '2025 · nejvyšší hora Afriky', en: '2025 · the highest mountain in Africa' } },
+        { value: '3 798 m', icon: 'summit', title: { cs: 'Grossglockner · Stüdlgrat', en: 'Grossglockner · Stüdlgrat' }, detail: { cs: '2026 · hřebenovou cestou na nejvyšší horu Rakouska', en: '2026 · via the ridge route to Austria’s highest peak' } },
+        { value: '3 dny', icon: 'time', title: { cs: 'Sám na Sahaře', en: 'Alone in the Sahara' }, detail: { cs: '2026 · tři dny bez jídla', en: '2026 · three days without food' } },
+        { value: '2 864 m', icon: 'summit', title: { cs: 'Triglav', en: 'Triglav' }, detail: { cs: 'Nejvyšší hora Slovinska', en: 'The highest mountain in Slovenia' } },
+        { value: '3 152 m', icon: 'flag', title: { cs: 'Piz Boè', en: 'Piz Boè' }, detail: { cs: 'První třítisícovka · Dolomity', en: 'First three-thousander · Dolomites' } },
+        { value: '1 mil.', icon: 'star', title: { cs: 'Odběratelů na YouTube', en: 'YouTube subscribers' }, detail: { cs: '2021 · oslava, kterou to celé začalo', en: '2021 · the celebration that started it all' } }
+      ],
+      goals: {
+        title: { cs: 'Cesta<br>na K2.', en: 'The road<br>to K2.' },
+        intro: { cs: 'Každý další vrchol je příprava na ten největší sen. Nejvíc si vážím toho, že jsem pochopil, co v životě chci a potřebuju.', en: 'Every summit is preparation for the biggest dream. What I value most is realising what I want and need in life.' },
+        items: [
+          { label: '2027', title: { cs: 'Matterhorn', en: 'Matterhorn' }, detail: { cs: '4 478 m · Walliské Alpy', en: '4,478 m · Pennine Alps' } },
+          { label: '2027', title: { cs: 'Mont Blanc', en: 'Mont Blanc' }, detail: { cs: '4 806 m · nejvyšší hora Alp', en: '4,806 m · the highest peak of the Alps' } },
+          { label: { cs: 'DÁL', en: 'NEXT' }, title: { cs: 'Aconcagua a Ama Dablam', en: 'Aconcagua and Ama Dablam' }, detail: { cs: 'Výška, technika a zkušenosti pro velkou expedici.', en: 'Altitude, technique and experience for the big expedition.' } },
+          { label: { cs: 'SEN', en: 'DREAM' }, title: { cs: 'K2', en: 'K2' }, detail: { cs: '8 611 m · hora hor. Projekt Pushing Renegades.', en: '8,611 m · the mountain of mountains. A Pushing Renegades project.' } }
+        ]
+      },
+      partnerOffer: {
+        text: { cs: 'Partner se stane součástí příběhu, který sledují statisíce lidí. Za sebou mám spolupráce se značkami jako Coca-Cola, LION nebo Lego.', en: 'A partner becomes part of a story followed by hundreds of thousands of people. I’ve worked with brands such as Coca-Cola, LION and Lego.' },
+        items: {
+          cs: ['Dedikované zapojení produktu nebo služby do YouTube videí', 'Přirozený dosah s potenciálem 100 000 zhlédnutí na video', 'Obsah z hor a expedic na cestě ke K2', 'Hledám: honorář, suplementy, vybavení, stravu'],
+          en: ['Dedicated integration of products or services in YouTube videos', 'Organic reach with a potential of 100,000 views per video', 'Content from the mountains and expeditions on the road to K2', 'Looking for: fee, supplements, gear, food']
+        },
+        reach: [
+          { value: '1 mil.', label: { cs: 'odběratelů YouTube', en: 'YouTube subscribers' } },
+          { value: '100 tis.', label: { cs: 'zhlédnutí na video (potenciál)', en: 'views per video (potential)' } }
+        ]
+      },
+      socials: [
+        { label: 'YouTube', url: 'https://www.youtube.com/@HouseBoxCZ' },
+        { label: 'YouTube 2', url: 'https://www.youtube.com/@HouseBox2' },
+        { label: 'Instagram', url: 'https://www.instagram.com/jakub.house/' }
+      ],
+      partners: [
+        { name: 'Hlavní partner', tier: 'main', draft: true },
+        { name: 'Partner', draft: true },
+        { name: 'Partner', draft: true },
+        { name: 'Partner', draft: true }
+      ],
+      gallery: [
+        { src: 'assets/athletes/jakub-vana/gallery-1.webp', alt: { cs: 'Jakub Váňa na hřebeni v mlze', en: 'Jakub Váňa on a ridge in the fog' } },
+        { src: 'assets/athletes/jakub-vana/gallery-2.webp', alt: { cs: 'Na vrcholu Triglavu', en: 'On the summit of Triglav' } },
+        { src: 'assets/athletes/jakub-vana/gallery-3.webp', alt: { cs: 'Jakub Váňa na divoké vodě', en: 'Jakub Váňa kayaking' } },
+        { src: 'assets/athletes/jakub-vana/gallery-4.webp', alt: { cs: 'Výstup přes kamenné pole', en: 'Climbing across a boulder field' } },
+        { src: 'assets/athletes/jakub-vana/gallery-5.webp', alt: { cs: 'Na vrcholu Grossglockneru', en: 'On the summit of Grossglockner' } },
+        { src: 'assets/athletes/jakub-vana/gallery-6.webp', alt: { cs: 'Na ferratě v Alpách', en: 'On a via ferrata in the Alps' } }
+      ]
     }
   ],
 
@@ -443,11 +523,12 @@ window.CONTENT = {
     { athlete: 'patrik-vebr', title: 'PATRIK VEBR' },
     { athlete: 'tomas-stverak', title: 'TOMÁŠ ŠTVERÁK' },
     { athlete: 'tereza-siruckova', title: 'TEREZA ŠIRŮČKOVÁ' },
-    { athlete: 'barbora-zavodnik', title: 'BARBORA ZÁVODNÍK' }
+    { athlete: 'barbora-zavodnik', title: 'BARBORA ZÁVODNÍK' },
+    { athlete: 'jakub-vana', title: 'JAKUB „HOUSE“ VÁŇA' }
   ],
 
   /* Sportovci zobrazení na hlavní stránce v sekci „The Renegades“ (slugy, v tomto pořadí). */
-  homeAthletes: ['jana-svecova', 'patrik-vebr', 'tomas-stverak', 'tereza-siruckova', 'barbora-zavodnik'],
+  homeAthletes: ['jana-svecova', 'patrik-vebr', 'tomas-stverak', 'tereza-siruckova', 'barbora-zavodnik', 'jakub-vana'],
 
   /* ---------- ZNAČKA ----------
      logo        … soubor loga agentury (SVG). null = zobrazí se textový nápis PUSHING RENEGADES.
@@ -506,6 +587,7 @@ window.CONTENT = {
     {
       slug: 'k2',
       featured: true,
+      athletes: ['jakub-vana'],
       draft: true,
       title: 'K2',
       kicker: { cs: 'Expedice', en: 'Expedition' },
@@ -544,7 +626,7 @@ window.CONTENT = {
         ]
       },
       team: [
-        { name: 'Jakub Váňa', role: { cs: 'Horolezec', en: 'Mountaineer' }, detail: { cs: 'Profil doplníme.', en: 'Profile coming soon.' } },
+        { name: 'Jakub Váňa', athlete: 'jakub-vana', role: { cs: 'Horolezec a youtuber', en: 'Mountaineer and YouTuber' }, detail: { cs: 'Herní youtuber (HouseBox), který vyměnil studio za hory. K2 je jeho velký sen.', en: 'A gaming YouTuber (HouseBox) who swapped the studio for the mountains. K2 is his big dream.' } },
         { name: 'Tomáš Petreček', role: { cs: 'Horolezec', en: 'Mountaineer' }, detail: { cs: 'Profil doplníme.', en: 'Profile coming soon.' } }
       ],
       offer: {
