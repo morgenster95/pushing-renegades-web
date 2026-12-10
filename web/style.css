@@ -498,8 +498,9 @@ dialog p {
     transition: none !important;
   }
 }
+html,
 body {
-  overflow-x: hidden;
+  overflow-x: clip; /* nic (pásky, rotované prvky) nesmí stránku rozšířit do strany – ani v mobilním Safari */
 }
 .button {
   transition: transform .25s,box-shadow .25s;
@@ -762,6 +763,7 @@ body {
 .tapes {
   height: 155px;
   position: relative;
+  overflow-x: clip; /* šikmé pásky nesmí rozšířit stránku (vodorovný posun na mobilu) */
   margin: 32px 0 20px;
   isolation: isolate;
 }
@@ -2581,7 +2583,8 @@ footer {
     gap: 34px;
   }
   .story-with-photo .story-photo {
-    position: static;
+    position: relative; /* ne static – jinak se barevná linka (::after) kreslí u spodního okraje obrazovky */
+    top: auto;
     aspect-ratio: 1 / 1;
   }
   .story-text p:first-of-type {
@@ -3203,4 +3206,22 @@ footer.site-footer {
 }
 @media (min-width: 601px) and (max-width: 1000px) {
   .achievement-grid > li:nth-child(2n+1):last-child { grid-column: span 2; }
+}
+
+/* Karusel na úzkém mobilu: 6 záložek se nesmí slévat – bez pořadových čísel, menší písmo */
+@media (max-width: 600px) {
+  .carousel-tabs { gap: 8px; }
+  .carousel-tab { justify-content: center; gap: 0; }
+  .carousel-tab small { display: none; }
+  .carousel-tab span { font-size: clamp(16px, 5vw, 22px); }
+}
+
+/* Aktuality: pevný počet sloupců podle šířky, aby v mřížce nezůstalo prázdné šedé pole */
+.news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1000px) {
+  .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news-grid > li:nth-child(odd):last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .news-grid { grid-template-columns: 1fr; }
 }
