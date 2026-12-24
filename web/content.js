@@ -819,9 +819,9 @@ window.CONTENT = {
         { src: 'assets/events/hang-up-2026/gallery-1.webp', alt: { cs: 'Kuba „House“ Váňa a Jana Švecová v Hangáru', en: 'Kuba “House” Váňa and Jana Švecová at Hangár' } },
         { src: 'assets/events/hang-up-2026/gallery-2.webp', alt: { cs: 'Renegádi na dopadovce mezi bouldery', en: 'The renegades on the crash pads between boulders' } },
         { src: 'assets/events/hang-up-2026/gallery-3.webp', alt: { cs: 'Kuba „House“ Váňa a Barbora Závodník v Hangáru', en: 'Kuba “House” Váňa and Barbora Závodník at Hangár' } },
-        { src: 'assets/events/hang-up-2026/gallery-4.webp', alt: { cs: 'Renegádi v Hangáru', en: 'The renegades at Hangár' } },
+        { src: 'assets/events/hang-up-2026/gallery-4.webp', alt: { cs: 'Kuba „House“ Váňa a Tomáš Petreček', en: 'Kuba “House” Váňa and Tomáš Petreček' } },
         { src: 'assets/events/hang-up-2026/gallery-5.webp', alt: { cs: 'Jana Švecová a Barbora Závodník v Hangáru', en: 'Jana Švecová and Barbora Závodník at Hangár' } },
-        { src: 'assets/events/hang-up-2026/gallery-6.webp', alt: { cs: 'Renegádi v Hangáru – portrét', en: 'The renegades at Hangár – portrait' } }
+        { src: 'assets/events/hang-up-2026/gallery-6.webp', alt: { cs: 'Tomáš Petreček v Hangáru', en: 'Tomáš Petreček at Hangár' } }
       ],
       inquiry: { cs: 'Mám zájem o spolupráci na akcích, jako byl Hang Up.', en: 'I’m interested in working together on events like Hang Up.' },
       next: 'k2',

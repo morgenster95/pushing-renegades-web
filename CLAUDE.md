@@ -50,7 +50,7 @@ Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?pro
 
 ## Otevřené úkoly
 
-- Hang Up 2026: ke schválení Honzou. Ověřit datum (12/2026), výsledky 14 a 8 boulderů, práva k fotkám Petra Chodury, který z pánů na fotkách je Tomáš Petreček (karta má zatím dvojportrét) a souhlas Tomáše se zveřejněním. Příjmení Barbory: web má „Závodník“, zadání „Závodníková“.
+- Hang Up 2026: ke schválení Honzou. Ověřit datum (12/2026), výsledky 14 a 8 boulderů, práva k fotkám Petra Chodury, souhlas Tomáše se zveřejněním. Na fotkách: Tomáš Petreček = tmavé vlasy, tričko „Moves are easy“ (potvrdit); plešatý v „I hate toe hooks“ = Honza Verner. Příjmení Barbory: web má „Závodník“, zadání „Závodníková“.
 
 - Kontaktní formulář nic neodesílá – napojit (Formspree / Web3Forms / vlastní backend).
 - Ověřit práva k fotkám od fotografů závodů (RunCzech, Malopolska, tiskové zprávy).
