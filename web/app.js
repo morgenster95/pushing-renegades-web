@@ -1,15 +1,17 @@
 /*
   Vykreslení webu. Texty, sportovci a fotky jsou v content.js – tady je jen šablona a chování.
-  Podstránky běží přes parametry URL: ?page=athletes, ?page=media, ?athlete=<slug>, ?project=<slug>, &lang=en
+  Podstránky běží přes parametry URL: ?page=athletes, ?page=media, ?athlete=<slug>, ?project=<slug>, ?event=<slug>, &lang=en
 */
 const C = window.CONTENT;
 const athletes = C.athletes;
 const projects = C.projects || [];
+const events = C.events || [];
 
 const params = new URLSearchParams(location.search);
 let lang = params.get('lang') === 'en' ? 'en' : 'cs';
 let athlete = athletes.findIndex(a => a.slug === params.get('athlete'));
 let project = athlete >= 0 ? -1 : projects.findIndex(p => p.slug === params.get('project'));
+let event = athlete >= 0 || project >= 0 ? -1 : events.findIndex(x => x.slug === params.get('event'));
 let page = ['athletes', 'media'].includes(params.get('page')) ? params.get('page') : 'home';
 let motionOff = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -28,7 +30,8 @@ const url = (i = -1, hash = '') => `?lang=${lang}${i >= 0 ? '&athlete=' + athlet
 const rosterUrl = () => `?lang=${lang}&page=athletes`;
 const pageUrl = name => `?lang=${lang}&page=${name}`;
 const projectUrl = (k, hash = '') => `?lang=${lang}&project=${projects[k].slug}${hash ? '#' + hash : ''}`;
-const currentUrl = () => athlete >= 0 ? url(athlete) : project >= 0 ? projectUrl(project) : page !== 'home' ? pageUrl(page) : url();
+const eventUrl = (k, hash = '') => `?lang=${lang}&event=${events[k].slug}${hash ? '#' + hash : ''}`;
+const currentUrl = () => athlete >= 0 ? url(athlete) : project >= 0 ? projectUrl(project) : event >= 0 ? eventUrl(event) : page !== 'home' ? pageUrl(page) : url();
 // Odkaz z content.js: '?athlete=x' / '?project=x' dostane jazyk, ostatní odkazy zůstanou.
 const link = u => u && u.startsWith('?') ? `?lang=${lang}&${u.slice(1)}` : u;
 // Štítek MOCKUP u položek s draft: true (vypíná brand.showDrafts v content.js).
@@ -127,7 +130,7 @@ function home() {
     ${otherProjects.length ? `<div class="project-rows">${otherProjects.map(projectRow).join('')}</div>` : ''}
   </section>` : '';
   const partners = C.partners && has(C.partners.tiers) ? partnersSection(C.partners.tiers, `${num()} / ${t('Partneři', 'Partners')}`, L(C.partners.title), L(C.partners.text), 'partners') : '';
-  const news = has(C.news) ? newsSection(C.news.slice(0, 4), `${num()} / ${t('Aktuality', 'News')}`) : '';
+  const news = has(C.news) ? newsSection(C.news.slice(0, 3), `${num()} / ${t('Aktuality', 'News')}`) : '';
   return `${hero()}
   <section id="approach" class="section manifesto">
     <div><span class="eyebrow">${num()} / ${L(h.stance.eyebrow)}</span><div class="pr-stamp">PR<span>↗</span></div><p class="pr-lines">PUBLIC RELATIONS<br>PERSONAL RECORDS<br>PUSH RENEGADES</p></div>
@@ -227,7 +230,7 @@ function filmBand(f, key) {
 
 /* ---------- aktuality ---------- */
 function newsSection(items, eyebrow) {
-  return `<section class="section news-section">
+  return `<section id="news" class="section news-section">
     <div class="section-head"><div><span class="eyebrow">${eyebrow}</span><h2>${t('Co je<br>nového.', 'What’s<br>new.')}</h2></div></div>
     <ul class="news-grid">${items.map(x => {
       const body = `<small>${L(x.date)}${draftTag(x)}</small><h3>${L(x.title)}</h3>${x.text ? `<p>${L(x.text)}</p>` : ''}${x.url ? '<span class="arrow" aria-hidden="true">↗</span>' : ''}`;
@@ -303,6 +306,54 @@ function projectPage(k) {
   ${offer}${partners}
   ${contact(L(p.inquiry))}
   ${projects.length > 1 ? `<section class="section next-athlete"><span class="eyebrow">${t('DALŠÍ PROJEKT', 'NEXT PROJECT')}</span>${button(projects[next].title, projectUrl(next), true)}</section>` : ''}
+  </div>`;
+}
+
+/* ---------- podstránka akce (závody, eventy) ----------
+   Skládá se ze stejných prvků jako projekt: scéna, čísla, příběh, karty renegádů, video pás, galerie. */
+function eventPage(k) {
+  const ev = events[k];
+  const num = () => NUM;
+  const stats = has(ev.stats) ? `<section class="profile-stats-band"><dl class="profile-stats">${ev.stats.map(s => `<div><dt>${L(s.value)}</dt><dd>${L(s.label)}</dd></div>`).join('')}</dl></section>` : '';
+  const story = storySection(ev.story, `${num()} / ${t('Příběh', 'The story')}`, ev.story && ev.story.photo, L(ev.story && ev.story.photoAlt) || ev.title);
+  const crewCard = m => {
+    const i = m.athlete ? bySlug(m.athlete) : -1;
+    const a = i >= 0 ? athletes[i] : null;
+    const accent = (a && a.accent) || m.accent;
+    const inner = `<div class="picture">${img(m.photo || (a && (a.cardPhoto || a.photo)), m.name)}<span class="number">${L(m.result)}</span>${a ? '<span class="arrow" aria-hidden="true">↗</span>' : ''}</div>
+    <div class="caption"><h3>${m.name}</h3><small>${a ? t('Profil renegáda', 'Renegade profile') + ' ↗' : L(m.role) || ''}</small></div>
+    ${m.detail ? `<p class="project-tagline">${L(m.detail)}</p>` : ''}`;
+    return a ? `<a class="athlete crew-card" href="${url(i)}"${accent ? ` style="--accent:${accent}"` : ''}>${inner}</a>`
+      : `<div class="athlete crew-card is-static"${accent ? ` style="--accent:${accent}"` : ''}>${inner}</div>`;
+  };
+  const crew = has(ev.crew) ? `<section id="crew" class="section">
+    <div class="section-head"><div><span class="eyebrow">${num()} / ${t('Renegádi na startu', 'Renegades on the start line')}</span><h2>${L(ev.crewTitle) || t('Naše<br>parta.', 'Our<br>crew.')}</h2></div>${ev.crewText ? `<p>${L(ev.crewText)}</p>` : ''}</div>
+    <div class="athletes">${ev.crew.map(crewCard).join('')}</div>
+  </section>` : '';
+  const video = ev.video ? filmBand({ eyebrow: { cs: 'Video', en: 'Video' }, ...ev.video }, 'event') : '';
+  const gallery = has(ev.gallery) ? `<section class="section">
+    <div class="section-head"><div><span class="eyebrow">${num()} / ${t('Fotky', 'Photos')}</span><h2>${t('Z Hangáru.', 'From the hangar.')}</h2></div>${ev.photoCredit ? `<p class="photo-credit">${t('Foto', 'Photo')}: ${ev.photoCredit}</p>` : ''}</div>
+    <div class="gallery">${ev.gallery.map(g => `<button data-action="photo" data-src="${g.src}" data-alt="${L(g.alt) || ''}" aria-label="${t('Zvětšit fotografii', 'Enlarge photograph')}">${img(g.src, L(g.alt) || '')}</button>`).join('')}</div>
+  </section>` : '';
+  const nextProject = ev.next ? projects.findIndex(p => p.slug === ev.next) : -1;
+  return `<div class="athlete-profile project-page event-page"${ev.accent ? ` style="--accent:${ev.accent}"` : ''}>
+  <div class="profile-back"><a class="eyebrow" href="${url(-1, 'news')}">← ${t('Co je nového', 'What’s new')}</a><span class="eyebrow">${t('AKCE', 'EVENT')} / ${L(ev.date)}${draftTag(ev)}</span></div>
+  <section class="profile-stage cinematic${ev.hero.cutout ? '' : ' no-figure'}" aria-label="${ev.title}">
+    <div class="depth-stage"><div class="depth-slide is-current">
+      ${sceneLayers(ev.hero, ev.title)}
+      <div class="scene-copy profile-scene-copy">
+        <span class="scene-index">${L(ev.kicker)}</span>
+        <h1>${ev.title}</h1>
+        ${ev.tagline ? `<p>${L(ev.tagline)}</p>` : ''}
+        <div class="profile-actions">${ev.video ? `<button class="button" data-action="film" data-film="event">${t('Pustit video', 'Play video')}<span aria-hidden="true">▷</span></button>` : ''}${has(ev.crew) ? button(t('Naše parta', 'Our crew'), '#crew', true) : ''}</div>
+      </div>
+      ${ev.illustrative ? `<span class="scene-caption">${t('ILUSTRAČNÍ FOTO', 'ILLUSTRATIVE PHOTO')}</span>` : ''}
+      <span class="scene-cross" aria-hidden="true">+</span>
+    </div></div>
+  </section>
+  ${stats}${story}${crew}${video}${gallery}
+  ${contact(L(ev.inquiry))}
+  ${nextProject >= 0 ? `<section class="section next-athlete"><span class="eyebrow">${L(ev.nextLabel) || t('DALŠÍ KROK', 'NEXT STEP')}</span>${button(projects[nextProject].title, projectUrl(nextProject), true)}</section>` : ''}
   </div>`;
 }
 
@@ -514,8 +565,8 @@ function render() {
   cleanupMotion();
   document.body.classList.toggle('motion-off', motionOff);
   document.documentElement.lang = lang;
-  document.title = `${athlete >= 0 ? athletes[athlete].name + ' — ' : project >= 0 ? projects[project].title + ' — ' : page === 'athletes' ? t('Sportovci — ', 'Athletes — ') : page === 'media' ? t('Média — ', 'Press — ') : ''}Push Renegades`;
-  const main = numbered(athlete >= 0 ? profile(athlete) : project >= 0 ? projectPage(project) : page === 'athletes' ? rosterPage() : page === 'media' && C.media ? mediaPage() : home());
+  document.title = `${athlete >= 0 ? athletes[athlete].name + ' — ' : project >= 0 ? projects[project].title + ' — ' : event >= 0 ? events[event].title + ' — ' : page === 'athletes' ? t('Sportovci — ', 'Athletes — ') : page === 'media' ? t('Média — ', 'Press — ') : ''}Push Renegades`;
+  const main = numbered(athlete >= 0 ? profile(athlete) : project >= 0 ? projectPage(project) : event >= 0 ? eventPage(event) : page === 'athletes' ? rosterPage() : page === 'media' && C.media ? mediaPage() : home());
   document.getElementById('app').innerHTML = nav() + `<main>${main}</main>` + footer();
   initLogos();
   initMotion();
@@ -564,7 +615,7 @@ document.addEventListener('click', e => {
     else show(`<small>VIDEO</small><h2 style="margin-top:25px">${t('Tady poběží<br>skutečný příběh.', 'The real story<br>will play here.')}</h2><p>${t('Video připravujeme.', 'The video is coming soon.')}</p>`);
   }
   if (action === 'film') {
-    const f = a.dataset.film === 'project' && project >= 0 ? projects[project].video : C.film;
+    const f = a.dataset.film === 'project' && project >= 0 ? projects[project].video : a.dataset.film === 'event' && event >= 0 ? events[event].video : C.film;
     const vertical = f.videoVertical && window.matchMedia('(max-width: 600px)').matches;
     const src = vertical ? f.videoVertical : f.video || f.videoVertical;
     if (src) show(`<div class="video-frame${vertical ? ' is-vertical' : ''}"><iframe src="${src}" title="Video — Push Renegades" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`);

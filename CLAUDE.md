@@ -21,13 +21,15 @@ Komunikace s uživatelem česky.
 | `tools/optimize-images.py` | Převod fotek do .webp (max 1800 px, průhlednost zachová). |
 | `podklady-sport/` | Zdrojové prezentace a fotky sportovců – **v .gitignore, nikdy necommitovat** (osobní telefony/e-maily). |
 
-Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?project=<slug>` (k2, rekord, tracking), `&lang=en`.
+Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?project=<slug>` (k2, rekord, tracking), `?event=<slug>` (hang-up-2026), `&lang=en`.
 
 ## Rozhodnutí (dodržovat)
 
 - **Vizuál:** jen směr *RAW / Break the Frame* (tmavá `#171817` + acid žlutá `#edff38`, Barlow Condensed / DM Sans / IBM Plex Mono). Ostatní koncepty, palety a přepínače byly odstraněny – nevracet.
 - **Název:** Push Renegades (dříve „Pushing Renegades“ – přejmenováno 12/2026, repo a e-mailové domény zatím beze změny). „We Push Renegades“ jen občas jako claim. Je to sportovní PR agentura (s.r.o. ve vzniku).
 - **Sportovci:** Jana Švecová, Patrik Vebr, Tomáš Štverák, Tereza Širůčková, Barbora Závodník, Jakub „House“ Váňa (youtuber HouseBox, tým K2 – propojený s projektem `k2`). Další (Tomáš Petreček…) přidávat až s dodanými podklady. Agostino, Procházka, Ondra nejsou potvrzení – nezveřejňovat.
+- **Akce** (`events` v content.js, `?event=<slug>`): stránka akce/závodu ze stejných prvků jako projekt (scéna, čísla, příběh, karty renegádů, video pás, galerie, kontakt). Fotky v `web/assets/events/<slug>/`. První: Hang Up 2026 (Hangár Ostrava, foto Petr Chodura).
+- **Adam Ondra:** s Push Renegades ho zatím nijak nepropojujeme – nepoužívat jeho fotky (na fotkách z Hangáru je na několika, ty jsou vyřazené), nezmiňovat ho v textech. Embed původního videa je v pořádku.
 - **Projekty** (K2, film Rekord, Tracking s Pavlem Paloncým) mají vlastní podstránky na šabloně profilu. Nové projekty jen přidat do `projects` v content.js.
 - **Partneři** jsou zvlášť pro agenturu (HP), pro každý projekt a pro každého sportovce – každý má jiná loga. Pravidla pro dodávání log jsou v README (SVG, průhledné, bez podkladu; web je zobrazuje jednobarevně bíle a dorovnává velikost podle poměru stran). Mixit, Alza, HUDY, Leki, Česká spořitelna, Shoptet jsou zatím jen záměry – nezobrazovat jejich loga bez podpisu.
 - **Mockupy:** neověřené texty a loga mají `draft: true` → štítek MOCKUP (`brand.showDrafts`). Nevymýšlet fakta o skutečných lidech; mockup psát obecně.
@@ -47,6 +49,8 @@ Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?pro
 - **Ověření vzhledu:** Claude in Chrome nebývá připojený → headless Chrome přes DevTools protokol (screenshoty desktop 1440 px a mobil 390 px). Headless vykresluje pomalu – animace (reveal, prach) na snímcích občas nejsou doběhlé, to není chyba.
 
 ## Otevřené úkoly
+
+- Hang Up 2026: ke schválení Honzou. Ověřit datum (12/2026), výsledky 14 a 8 boulderů, práva k fotkám Petra Chodury, který z pánů na fotkách je Tomáš Petreček (karta má zatím dvojportrét) a souhlas Tomáše se zveřejněním. Příjmení Barbory: web má „Závodník“, zadání „Závodníková“.
 
 - Kontaktní formulář nic neodesílá – napojit (Formspree / Web3Forms / vlastní backend).
 - Ověřit práva k fotkám od fotografů závodů (RunCzech, Malopolska, tiskové zprávy).

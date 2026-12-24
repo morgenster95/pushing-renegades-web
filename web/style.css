@@ -3225,3 +3225,17 @@ footer.site-footer {
 @media (max-width: 600px) {
   .news-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Akce (?event=…): karty renegádů a autor fotek ---------- */
+.crew-card.is-static { cursor: default; }
+.crew-card .number {
+  color: var(--accent);
+  background: rgba(23, 24, 23, .82);
+  padding: 5px 8px;
+}
+.photo-credit {
+  font: 500 11px 'IBM Plex Mono', monospace;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
