@@ -115,7 +115,7 @@ window.CONTENT = {
         { name: 'Partner', draft: true }
       ],
       news: [
-        { date: '12/2026', title: { cs: 'Hang Up 2026 v ostravském Hangáru', en: 'Hang Up 2026 at Hangár Ostrava' }, text: { cs: 'S renegády na boulderových závodech v Ostravě.', en: 'With the renegades at the bouldering competition in Ostrava.' }, url: '?event=hang-up-2026' }
+        { date: '12. 12. 2026', title: { cs: 'Hang Up 2026 v ostravském Hangáru', en: 'Hang Up 2026 at Hangár Ostrava' }, text: { cs: 'S renegády na boulderových závodech v Ostravě.', en: 'With the renegades at the bouldering competition in Ostrava.' }, url: '?event=hang-up-2026' }
       ],
       gallery: [
         { src: 'assets/athletes/jana-svecova/gallery-1.webp', alt: { cs: 'Jana Švecová v boulderu', en: 'Jana Švecová on a boulder' } },
@@ -427,7 +427,7 @@ window.CONTENT = {
         { name: 'Partner', draft: true }
       ],
       news: [
-        { date: '12/2026', title: { cs: 'Hang Up 2026 v ostravském Hangáru', en: 'Hang Up 2026 at Hangár Ostrava' }, text: { cs: 'S renegády na boulderových závodech v Ostravě.', en: 'With the renegades at the bouldering competition in Ostrava.' }, url: '?event=hang-up-2026' }
+        { date: '12. 12. 2026', title: { cs: 'Hang Up 2026 v ostravském Hangáru', en: 'Hang Up 2026 at Hangár Ostrava' }, text: { cs: 'S renegády na boulderových závodech v Ostravě.', en: 'With the renegades at the bouldering competition in Ostrava.' }, url: '?event=hang-up-2026' }
       ],
       gallery: [
         { src: 'assets/athletes/barbora-zavodnik/gallery-1.webp', alt: { cs: 'Barbora Závodník v závodě', en: 'Barbora Závodník racing' } },
@@ -510,7 +510,7 @@ window.CONTENT = {
         { name: 'Partner', draft: true }
       ],
       news: [
-        { date: '12/2026', title: { cs: 'Hang Up 2026 v ostravském Hangáru', en: 'Hang Up 2026 at Hangár Ostrava' }, text: { cs: 'Závodní premiéra: 8 zdolaných boulderů z třiceti.', en: 'Competition debut: 8 of 30 boulders topped.' }, url: '?event=hang-up-2026' }
+        { date: '12. 12. 2026', title: { cs: 'Hang Up 2026 v ostravském Hangáru', en: 'Hang Up 2026 at Hangár Ostrava' }, text: { cs: 'Závodní premiéra: 8 zdolaných boulderů z třiceti.', en: 'Competition debut: 8 of 30 boulders topped.' }, url: '?event=hang-up-2026' }
       ],
       gallery: [
         { src: 'assets/athletes/jakub-vana/gallery-1.webp', alt: { cs: 'Jakub Váňa na hřebeni v mlze', en: 'Jakub Váňa on a ridge in the fog' } },
@@ -774,7 +774,7 @@ window.CONTENT = {
   events: [
     {
       slug: 'hang-up-2026',
-      date: '12/2026',
+      date: '12. 12. 2026',
       title: 'HANG UP 2026',
       kicker: { cs: 'Boulderové závody · Hangár Ostrava', en: 'Bouldering competition · Hangár Ostrava' },
       tagline: { cs: 'Třicet boulderů, tři hodiny a přes 360 závodníků. Uprostřed toho čtyři renegádi – a jedna závodní premiéra.', en: 'Thirty boulders, three hours and over 360 competitors. Four renegades in the middle of it – and one competition debut.' },
@@ -790,12 +790,12 @@ window.CONTENT = {
         photoAlt: { cs: 'Renegádi na závodech Hang Up v ostravském Hangáru', en: 'The renegades at Hang Up in Ostrava’s Hangár' },
         paragraphs: {
           cs: [
-            'Hang Up je boulderový závod v ostravském Hangáru. Čtvrtý ročník přilákal přes tři sta šedesát závodníků, kteří měli tři hodiny na to, aby zdolali co nejvíc z třiceti boulderů.',
+            'Hang Up je boulderový závod v ostravském Hangáru. Čtvrtý ročník 12. prosince 2026 přilákal přes tři sta šedesát závodníků, kteří měli tři hodiny na to, aby zdolali co nejvíc z třiceti boulderů.',
             'Za Push Renegades vyrazila na start silná parta. Tomáš Petreček zdolal čtrnáct boulderů. Kuba „House“ Váňa si v Ostravě odbyl svou závodní premiéru a připsal si jich osm.',
             'Součástí výpravy byly také Jana Švecová a Barbora Závodník. Pro Kubu a Tomáše to byl další společný krok na cestě, která má jednou vést až pod K2.'
           ],
           en: [
-            'Hang Up is a bouldering competition at Hangár in Ostrava. Its fourth edition drew more than three hundred and sixty competitors, who had three hours to top as many of thirty boulders as they could.',
+            'Hang Up is a bouldering competition at Hangár in Ostrava. Its fourth edition on 12 December 2026 drew more than three hundred and sixty competitors, who had three hours to top as many of thirty boulders as they could.',
             'Push Renegades lined up a strong crew. Tomáš Petreček topped fourteen boulders. Kuba “House” Váňa made his competition debut in Ostrava and topped eight.',
             'Jana Švecová and Barbora Závodník were part of the trip too. For Kuba and Tomáš it was another step together on a road that should one day lead to the foot of K2.'
           ]
@@ -853,7 +853,7 @@ window.CONTENT = {
      [{ date, title: { cs, en }, text: { cs, en }, url (volitelně, i odkaz na profil: '?athlete=slug') }] – nejnovější nahoře, zobrazí se 4.
   */
   news: [
-    { date: '12/2026', title: { cs: 'Hang Up 2026: renegádi v Hangáru', en: 'Hang Up 2026: renegades in the hangar' }, text: { cs: 'Tomáš Petreček 14 boulderů, Kuba „House“ Váňa 8 při závodní premiéře.', en: 'Tomáš Petreček topped 14 boulders, Kuba “House” Váňa 8 on his competition debut.' }, url: '?event=hang-up-2026' },
+    { date: '12. 12. 2026', title: { cs: 'Hang Up 2026: renegádi v Hangáru', en: 'Hang Up 2026: renegades in the hangar' }, text: { cs: 'Tomáš Petreček 14 boulderů, Kuba „House“ Váňa 8 při závodní premiéře.', en: 'Tomáš Petreček topped 14 boulders, Kuba “House” Váňa 8 on his competition debut.' }, url: '?event=hang-up-2026' },
     { date: '12/2026', draft: true, title: { cs: 'Patrik Vebr jde ve Valencii po rekordu', en: 'Patrik Vebr goes for the record in Valencia' }, text: { cs: '7. prosince první pokus o český maratonský rekord 2:11:57.', en: 'First attempt at the 2:11:57 Czech marathon record on 7 December.' }, url: '?project=rekord' },
     { date: '12/2026', draft: true, title: { cs: 'Natáčíme úvodní spot', en: 'Shooting the launch film' }, text: { cs: 'Renegádi před kamerou. Premiéra v lednu 2027.', en: 'The renegades in front of the camera. Premiere in January 2027.' } },
     { date: '2026', draft: true, title: { cs: 'Jana Švecová: prvopřelez Tokyo Drift 8C', en: 'Jana Švecová: first ascent of Tokyo Drift 8C' }, text: { cs: 'Už třetí skalní 8C v Janině kariéře.', en: 'The third 8C on rock in Jana’s career.' }, url: '?athlete=jana-svecova' }
