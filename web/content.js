@@ -136,7 +136,7 @@ window.CONTENT = {
       photo: 'assets/athletes/patrik-vebr/portrait.webp',
       cardPhoto: 'assets/athletes/patrik-vebr/card.webp',
       stats: [
-        { value: '2:16:27', label: { cs: 'maraton · Barcelona 2026', en: 'marathon · Barcelona 2026' } },
+        { value: '2:12:40', label: { cs: 'maraton · Valencia 2026', en: 'marathon · Valencia 2026' } },
         { value: '1:03:24', label: { cs: 'půlmaraton · Valencia 2024', en: 'half marathon · Valencia 2024' } },
         { value: '2:11:57', label: { cs: 'cíl: český rekord', en: 'target: Czech record' } }
       ],
@@ -146,16 +146,19 @@ window.CONTENT = {
           cs: [
             'S atletikou jsem začínal v Ústí nad Orlicí a postupně se od kratších tratí propracoval až k maratonu. Běhání se z koníčku stalo životním stylem a nakonec i cestou k profesionálnímu sportu. Za poslední roky mám za sebou tisíce naběhaných kilometrů, náročná soustředění v Keni a řadu závodů doma i v zahraničí.',
             'V březnu 2026 jsem v Barceloně zaběhl maraton za 2:16:27, nejrychlejší český výkon za posledních šest let. Byl to důležitý milník, ale rozhodně ne konečná stanice.',
-            'Mým cílem je překonat český maratonský rekord 2:11:57, který v roce 1993 zaběhl Karel David. Tomu jsem podřídil poslední dva roky přípravy. První pokus proběhne 7. prosince 2026 ve Valencii.'
+            'Mým cílem je překonat český maratonský rekord 2:11:57, který v roce 1993 zaběhl Karel David. Tomu jsem podřídil poslední dva roky přípravy.',
+            'První pokus přišel 6. prosince 2026 ve Valencii. Časem 2:12:40 jsem se stal třetím nejrychlejším českým maratoncem historie a splnil kvalifikační limit na mistrovství Evropy. Na rekord mi chybělo pouhých 43 sekund.'
           ],
           en: [
             'I started athletics in Ústí nad Orlicí and gradually worked my way up from shorter distances to the marathon. Running turned from a hobby into a lifestyle and eventually into a professional career. Over the last years I’ve logged thousands of kilometres, tough training camps in Kenya and many races at home and abroad.',
             'In March 2026 I ran 2:16:27 in Barcelona, the fastest Czech marathon in six years. An important milestone, but definitely not the finish line.',
-            'My goal is to break the Czech marathon record of 2:11:57, set by Karel David in 1993. I’ve dedicated the last two years of training to it. The first attempt takes place on 7 December 2026 in Valencia.'
+            'My goal is to break the Czech marathon record of 2:11:57, set by Karel David in 1993. I’ve dedicated the last two years of training to it.',
+            'The first attempt came on 6 December 2026 in Valencia. With 2:12:40 I became the third-fastest Czech marathoner in history and met the qualifying standard for the European Championships. I missed the record by just 43 seconds.'
           ]
         }
       },
       achievements: [
+        { value: '2:12:40', icon: 'time', title: { cs: 'Maraton Valencia', en: 'Valencia Marathon' }, detail: { cs: '6. 12. 2026 · 3. nejrychlejší Čech v historii · limit na mistrovství Evropy', en: '6 Dec 2026 · third-fastest Czech in history · European Championships standard' } },
         { value: '1.', title: { cs: 'Mistrovství ČR v půlmaratonu', en: 'Czech Half Marathon Championships' }, detail: { cs: '2025', en: '2025' } },
         { value: '1.', title: { cs: 'Mistrovství ČR na 5 km', en: 'Czech 5 km Championships' }, detail: { cs: '2025', en: '2025' } },
         { value: '3×', icon: 'streak', title: { cs: 'Nejlepší Čech na Pražském půlmaratonu', en: 'Best Czech at the Prague Half Marathon' }, detail: { cs: '2023, 2024, 2025 · v roce 2025 i první Evropan celkově', en: '2023, 2024, 2025 · in 2025 also first European overall' } },
@@ -167,7 +170,7 @@ window.CONTENT = {
         title: { cs: 'REKORD.<br>Jak se mění historie.', en: 'REKORD.<br>How history changes.' },
         intro: { cs: 'Cestu za českým maratonským rekordem zachycuje připravovaný dokumentární film v režii Jana Šimánka. Natáčení probíhá už teď, kdy ještě nikdo neví, jak celý příběh dopadne.', en: 'The road to the Czech marathon record is being captured in an upcoming documentary directed by Jan Šimánek. Filming is already underway – while nobody yet knows how the story ends.' },
         items: [
-          { label: '7. 12. 2026', title: { cs: 'První pokus o rekord', en: 'First record attempt' }, detail: { cs: 'Maraton ve Valencii. Cíl: pokořit 2:11:57 Karla Davida z roku 1993.', en: 'Valencia Marathon. Target: beat Karel David’s 2:11:57 from 1993.' } },
+          { label: '6. 12. 2026', title: { cs: 'První pokus o rekord', en: 'First record attempt' }, detail: { cs: 'Maraton ve Valencii za 2:12:40 – třetí nejrychlejší český maraton historie a limit na mistrovství Evropy. Na rekord 2:11:57 Karla Davida z roku 1993 chybělo 43 sekund.', en: 'Valencia Marathon in 2:12:40 – the third-fastest Czech marathon in history and the European Championships standard. Just 43 seconds off Karel David’s 2:11:57 from 1993.' } },
           { label: 'FILM', title: { cs: 'Zákulisí vrcholového sportu', en: 'Behind the scenes of elite sport' }, detail: { cs: 'Tréninky, soustředění v Keni, spolupráce s trenérem, osobní život i rekordní pokusy. A příběh nové generace českých vytrvalců.', en: 'Training, camps in Kenya, work with the coach, personal life and the record attempts. And the story of a new generation of Czech distance runners.' } }
         ]
       },
@@ -192,6 +195,9 @@ window.CONTENT = {
         { name: 'Partner', draft: true },
         { name: 'Partner', draft: true },
         { name: 'Partner', draft: true }
+      ],
+      news: [
+        { date: '6. 12. 2026', title: { cs: 'Patrik Vebr ve Valencii: 2:12:40', en: 'Patrik Vebr in Valencia: 2:12:40' }, text: { cs: 'Třetí nejrychlejší český maratonec historie a limit na mistrovství Evropy. Na rekord chybělo 43 sekund.', en: 'Third-fastest Czech marathoner in history and the European Championships standard. Just 43 seconds off the record.' }, url: '?project=rekord' }
       ],
       gallery: [
         { src: 'assets/athletes/patrik-vebr/gallery-1.webp', alt: { cs: 'Patrik Vebr na Pražském půlmaratonu', en: 'Patrik Vebr at the Prague Half Marathon' } },
@@ -664,18 +670,20 @@ window.CONTENT = {
       hero: { word: '2:11:57', background: 'assets/athletes/patrik-vebr/hero.webp', cutout: 'assets/athletes/patrik-vebr/cutout.webp' },
       stats: [
         { value: '2:11:57', label: { cs: 'český rekord · 1993', en: 'Czech record · 1993' } },
-        { value: '2:16:27', label: { cs: 'Patrikův maraton · 2026', en: 'Patrik’s marathon · 2026' } },
-        { value: '7. 12.', label: { cs: 'první pokus · Valencia', en: 'first attempt · Valencia' } }
+        { value: '2:12:40', label: { cs: 'první pokus · Valencia 6. 12. 2026', en: 'first attempt · Valencia 6 Dec 2026' } },
+        { value: '43 s', label: { cs: 'chybělo k rekordu', en: 'off the record' } }
       ],
       story: {
         title: { cs: 'Natáčíme, i když nikdo neví, jak to dopadne.', en: 'We are filming, even though nobody knows how it ends.' },
         paragraphs: {
           cs: [
             'Rekord 2:11:57 vydržel přes třicet let. Patrik Vebr mu podřídil poslední dva roky: tisíce kilometrů, soustředění v Keni a závody doma i v zahraničí.',
+            'První pokus přišel 6. prosince 2026 ve Valencii. Časem 2:12:40 se Patrik stal třetím nejrychlejším českým maratoncem historie a splnil kvalifikační limit na mistrovství Evropy. Na rekord mu chybělo pouhých 43 sekund.',
             'Dokumentární film v režii Jana Šimánka zachycuje cestu za rekordem zevnitř. Tréninky, spolupráci s trenérem, osobní život i samotné rekordní pokusy. A příběh nové generace českých vytrvalců.'
           ],
           en: [
             'The 2:11:57 record has stood for over thirty years. Patrik Vebr has dedicated the last two years to it: thousands of kilometres, training camps in Kenya and races at home and abroad.',
+            'The first attempt came on 6 December 2026 in Valencia. With 2:12:40 Patrik became the third-fastest Czech marathoner in history and met the qualifying standard for the European Championships. He missed the record by just 43 seconds.',
             'The documentary directed by Jan Šimánek follows the road to the record from the inside. Training, work with the coach, personal life and the record attempts themselves. And the story of a new generation of Czech distance runners.'
           ]
         }
@@ -684,7 +692,7 @@ window.CONTENT = {
         title: { cs: 'Jak se mění<br>historie.', en: 'How history<br>changes.' },
         items: [
           { label: '2024–26', title: { cs: 'Příprava', en: 'Preparation' }, detail: { cs: 'Soustředění v Keni, závody a postupné zlepšování až na 2:16:27 v Barceloně.', en: 'Camps in Kenya, races and steady progress down to 2:16:27 in Barcelona.' } },
-          { label: '7. 12. 2026', title: { cs: 'Valencia', en: 'Valencia' }, detail: { cs: 'První pokus o český rekord.', en: 'First attempt at the Czech record.' } },
+          { label: '6. 12. 2026', title: { cs: 'Valencia: 2:12:40', en: 'Valencia: 2:12:40' }, detail: { cs: 'První pokus o český rekord. Třetí nejrychlejší Čech historie, limit na mistrovství Evropy – a 43 sekund od rekordu.', en: 'First attempt at the Czech record. Third-fastest Czech in history, European Championships standard – and 43 seconds off the record.' } },
           { label: 'FILM', title: { cs: 'Premiéra', en: 'Premiere' }, detail: { cs: 'Termín premiéry oznámíme.', en: 'Premiere date to be announced.' } }
         ]
       },
@@ -854,7 +862,7 @@ window.CONTENT = {
   */
   news: [
     { date: '12. 12. 2026', title: { cs: 'Hang Up 2026: renegádi v Hangáru', en: 'Hang Up 2026: renegades in the hangar' }, text: { cs: 'Tomáš Petreček 14 boulderů, Kuba „House“ Váňa 8 při závodní premiéře.', en: 'Tomáš Petreček topped 14 boulders, Kuba “House” Váňa 8 on his competition debut.' }, url: '?event=hang-up-2026' },
-    { date: '12/2026', draft: true, title: { cs: 'Patrik Vebr jde ve Valencii po rekordu', en: 'Patrik Vebr goes for the record in Valencia' }, text: { cs: '7. prosince první pokus o český maratonský rekord 2:11:57.', en: 'First attempt at the 2:11:57 Czech marathon record on 7 December.' }, url: '?project=rekord' },
+    { date: '6. 12. 2026', title: { cs: 'Patrik Vebr ve Valencii: 2:12:40', en: 'Patrik Vebr in Valencia: 2:12:40' }, text: { cs: 'Třetí nejrychlejší český maratonec historie a limit na mistrovství Evropy. Na rekord chybělo 43 sekund.', en: 'Third-fastest Czech marathoner in history and the European Championships standard. Just 43 seconds off the record.' }, url: '?project=rekord' },
     { date: '12/2026', draft: true, title: { cs: 'Natáčíme úvodní spot', en: 'Shooting the launch film' }, text: { cs: 'Renegádi před kamerou. Premiéra v lednu 2027.', en: 'The renegades in front of the camera. Premiere in January 2027.' } },
     { date: '2026', draft: true, title: { cs: 'Jana Švecová: prvopřelez Tokyo Drift 8C', en: 'Jana Švecová: first ascent of Tokyo Drift 8C' }, text: { cs: 'Už třetí skalní 8C v Janině kariéře.', en: 'The third 8C on rock in Jana’s career.' }, url: '?athlete=jana-svecova' }
   ],
