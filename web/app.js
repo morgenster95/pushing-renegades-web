@@ -316,6 +316,11 @@ function eventPage(k) {
   const num = () => NUM;
   const stats = has(ev.stats) ? `<section class="profile-stats-band"><dl class="profile-stats">${ev.stats.map(s => `<div><dt>${L(s.value)}</dt><dd>${L(s.label)}</dd></div>`).join('')}</dl></section>` : '';
   const story = storySection(ev.story, `${num()} / ${t('Příběh', 'The story')}`, ev.story && ev.story.photo, L(ev.story && ev.story.photoAlt) || ev.title);
+  const eth = ev.ethos;
+  const ethos = eth ? `<section class="section manifesto event-ethos">
+    <div><span class="eyebrow">${num()} / ${L(eth.eyebrow) || 'PUSH RENEGADES'}</span><div class="pr-stamp">${eth.stamp || 'PUSH'}<span>↗</span></div>${eth.lines ? `<p class="pr-lines">${L(eth.lines)}</p>` : ''}</div>
+    <div><div class="finish-line"><h2 class="finish-title">${L(eth.title).split('<br>').map((line, i) => `<span style="--i:${i}">${line}</span>`).join('')}</h2></div>${(L(eth.paragraphs) || []).map(p => `<p>${p}</p>`).join('')}${has(eth.pillars) ? `<dl class="pillars">${eth.pillars.map(x => `<div><dt>${L(x.label)}</dt><dd>${L(x.text)}</dd></div>`).join('')}</dl>` : ''}</div>
+  </section>` : '';
   const crewCard = m => {
     const i = m.athlete ? bySlug(m.athlete) : -1;
     const a = i >= 0 ? athletes[i] : null;
@@ -351,7 +356,7 @@ function eventPage(k) {
       <span class="scene-cross" aria-hidden="true">+</span>
     </div></div>
   </section>
-  ${stats}${story}${crew}${video}${gallery}
+  ${stats}${story}${ethos}${crew}${video}${gallery}
   ${contact(L(ev.inquiry))}
   ${nextProject >= 0 ? `<section class="section next-athlete"><span class="eyebrow">${L(ev.nextLabel) || t('DALŠÍ KROK', 'NEXT STEP')}</span>${button(projects[nextProject].title, projectUrl(nextProject), true)}</section>` : ''}
   </div>`;

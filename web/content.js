@@ -801,6 +801,27 @@ window.CONTENT = {
           ]
         }
       },
+      ethos: {
+        eyebrow: { cs: 'Více než závod', en: 'More than a race' },
+        stamp: 'PUSH',
+        lines: { cs: 'RŮZNÉ DISCIPLÍNY<br>RŮZNÉ ÚROVNĚ<br>JEDNA PARTA', en: 'DIFFERENT SPORTS<br>DIFFERENT LEVELS<br>ONE CREW' },
+        title: { cs: 'Více<br>než závod.', en: 'More<br>than a race.' },
+        paragraphs: {
+          cs: [
+            'Hang Up nebyl jen o počtu zdolaných boulderů. Byl především o setkání lidí, které spojuje vášeň pro sport, chuť překonávat vlastní hranice a odvaha zkoušet nové věci.',
+            'Právě na takových základech stavíme komunitu Push Renegades. Nejde jen o rekordy a vítězství, ale také o společné zážitky, vzájemnou inspiraci a cestu za vlastními cíli.'
+          ],
+          en: [
+            'Hang Up wasn’t just about the number of boulders topped. Above all, it was a meeting of people who share a passion for sport, the drive to push their own limits and the courage to try new things.',
+            'That is exactly what the Push Renegades community is built on. It’s not only about records and wins, but about shared experiences, inspiring each other and the road to our own goals.'
+          ]
+        },
+        pillars: [
+          { label: { cs: 'Napříč disciplínami', en: 'Across disciplines' }, text: { cs: 'Alpinisté, boulderistka i trailová běžkyně na jedné stěně.', en: 'Mountaineers, a boulderer and a trail runner on one wall.' } },
+          { label: { cs: 'Napříč úrovněmi', en: 'Across levels' }, text: { cs: 'Zkušení lezci vedle závodní premiéry.', en: 'Seasoned climbers next to a competition debut.' } },
+          { label: { cs: 'Mimo komfortní zónu', en: 'Out of the comfort zone' }, text: { cs: 'Inspirujeme se, podporujeme se a zkoušíme nové věci.', en: 'We inspire each other, back each other and try new things.' } }
+        ]
+      },
       crewTitle: { cs: 'Renegádi<br>v Hangáru.', en: 'Renegades<br>in the hangar.' },
       crew: [
         { name: 'Tomáš Petreček', photo: 'assets/events/hang-up-2026/crew-tomas.webp', accent: '#edff38', result: { cs: '14 / 30 boulderů', en: '14 / 30 boulders' }, role: { cs: 'Horolezec · tým K2', en: 'Mountaineer · K2 team' }, detail: { cs: 'Nejvíc zdolaných boulderů z naší party.', en: 'The most boulders topped in our crew.' } },
