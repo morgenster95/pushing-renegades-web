@@ -40,7 +40,9 @@ window.CONTENT = {
                   prázdné = sekce Partneři se nezobrazí
      values     … volitelně „Mise a hodnoty“, stejná struktura jako goals
      news       … volitelně aktuality sportovce: [{ date, title: { cs, en }, text: { cs, en }, url }]
-     gallery    … fotky: [{ src, alt: { cs, en } }]
+     gallery    … fotky: [{ src, alt: { cs, en } }] – 1. a 4. fotka mají vysoké políčko, dávejte tam fotky na výšku
+     pos (u fotky) … volitelně výřez, např. '50% 85%' = drž spodní část fotky
+     galleryLayout … 'wide' = všechny fotky jsou na šířku (mřížka 3 × 2 bez vysokých políček)
      video      … odkaz na YouTube / Vimeo (embed), např. 'https://www.youtube.com/embed/XXXX'
   */
   athletes: [
@@ -118,12 +120,12 @@ window.CONTENT = {
         { date: '12. 12. 2026', title: { cs: 'Hang Up 2026 v ostravském Hangáru', en: 'Hang Up 2026 at Hangár Ostrava' }, text: { cs: 'S renegády na boulderových závodech v Ostravě.', en: 'With the renegades at the bouldering competition in Ostrava.' }, url: '?event=hang-up-2026' }
       ],
       gallery: [
-        { src: 'assets/athletes/jana-svecova/gallery-1.webp', alt: { cs: 'Jana Švecová v boulderu', en: 'Jana Švecová on a boulder' } },
         { src: 'assets/athletes/jana-svecova/gallery-2.webp', alt: { cs: 'Jana Švecová při lezení', en: 'Jana Švecová climbing' } },
+        { src: 'assets/athletes/jana-svecova/gallery-1.webp', alt: { cs: 'Jana Švecová v boulderu', en: 'Jana Švecová on a boulder' } },
         { src: 'assets/athletes/jana-svecova/gallery-3.webp', alt: { cs: 'Portrét Jany Švecové', en: 'Portrait of Jana Švecová' } },
         { src: 'assets/athletes/jana-svecova/gallery-4.webp', alt: { cs: 'Jana Švecová pod skálou', en: 'Jana Švecová at the crag' } },
         { src: 'assets/athletes/jana-svecova/gallery-5.webp', alt: { cs: 'Lezecká komunita na skalách', en: 'Climbing community at the crag' } },
-        { src: 'assets/athletes/jana-svecova/gallery-6.webp', alt: { cs: 'Trénink v boulderovce', en: 'Training at the bouldering gym' } }
+        { src: 'assets/athletes/jana-svecova/gallery-6.webp', pos: '50% 8%', alt: { cs: 'Trénink v boulderovce', en: 'Training at the bouldering gym' } }
       ]
     },
     {
@@ -199,6 +201,7 @@ window.CONTENT = {
       news: [
         { date: '6. 12. 2026', title: { cs: 'Patrik Vebr ve Valencii: 2:12:40', en: 'Patrik Vebr in Valencia: 2:12:40' }, text: { cs: 'Třetí nejrychlejší český maratonec historie a limit na mistrovství Evropy. Na rekord chybělo 43 sekund.', en: 'Third-fastest Czech marathoner in history and the European Championships standard. Just 43 seconds off the record.' }, url: '?project=rekord' }
       ],
+      galleryLayout: 'wide',
       gallery: [
         { src: 'assets/athletes/patrik-vebr/gallery-1.webp', alt: { cs: 'Patrik Vebr na Pražském půlmaratonu', en: 'Patrik Vebr at the Prague Half Marathon' } },
         { src: 'assets/athletes/patrik-vebr/gallery-2.webp', alt: { cs: 'Patrik Vebr s fanoušky', en: 'Patrik Vebr with fans' } },
@@ -285,12 +288,13 @@ window.CONTENT = {
         { name: 'Partner', draft: true },
         { name: 'Partner', draft: true }
       ],
+      galleryLayout: 'wide',
       gallery: [
         { src: 'assets/athletes/tomas-stverak/gallery-1.webp', alt: { cs: 'Tomáš Štverák s čelovkou za soumraku', en: 'Tomáš Štverák with a headlamp at dusk' } },
         { src: 'assets/athletes/tomas-stverak/gallery-2.webp', alt: { cs: 'Výstup po skalách', en: 'Climbing over rocks' } },
         { src: 'assets/athletes/tomas-stverak/gallery-3.webp', alt: { cs: 'Zimní trénink na horách', en: 'Winter training in the mountains' } },
-        { src: 'assets/athletes/tomas-stverak/gallery-4.webp', alt: { cs: 'Tomáš Štverák na závodě', en: 'Tomáš Štverák racing' } },
         { src: 'assets/athletes/tomas-stverak/gallery-5.webp', alt: { cs: 'Cíl Lysohorského Ultra Trailu', en: 'Finish of the Lysohorský Ultra Trail' } },
+        { src: 'assets/athletes/tomas-stverak/gallery-4.webp', alt: { cs: 'Tomáš Štverák na závodě', en: 'Tomáš Štverák racing' } },
         { src: 'assets/athletes/tomas-stverak/gallery-6.webp', alt: { cs: 'Tomáš Štverák na UTMB', en: 'Tomáš Štverák at UTMB' } }
       ]
     },
@@ -456,7 +460,7 @@ window.CONTENT = {
       cardPhoto: 'assets/athletes/jakub-vana/card.webp',
       stats: [
         { value: '5 895 m', label: { cs: 'Kilimandžáro · 2025', en: 'Kilimanjaro · 2025' } },
-        { value: '1 mil.', label: { cs: 'odběratelů na YouTube', en: 'YouTube subscribers' } },
+        { value: '1,32 mil.', label: { cs: 'odběratelů na YouTube', en: 'YouTube subscribers' } },
         { value: '15 let', label: { cs: 'tvorby na YouTube', en: 'of YouTube creation' } }
       ],
       story: {
@@ -500,7 +504,7 @@ window.CONTENT = {
           en: ['Dedicated integration of products or services in YouTube videos', 'Organic reach with a potential of 100,000 views per video', 'Content from the mountains and expeditions on the road to K2', 'Looking for: fee, supplements, gear, food']
         },
         reach: [
-          { value: '1 mil.', label: { cs: 'odběratelů YouTube', en: 'YouTube subscribers' } },
+          { value: '1,32 mil.', label: { cs: 'odběratelů YouTube', en: 'YouTube subscribers' } },
           { value: '100 tis.', label: { cs: 'zhlédnutí na video (potenciál)', en: 'views per video (potential)' } }
         ]
       },
@@ -521,10 +525,97 @@ window.CONTENT = {
       gallery: [
         { src: 'assets/athletes/jakub-vana/gallery-1.webp', alt: { cs: 'Jakub Váňa na hřebeni v mlze', en: 'Jakub Váňa on a ridge in the fog' } },
         { src: 'assets/athletes/jakub-vana/gallery-2.webp', alt: { cs: 'Na vrcholu Triglavu', en: 'On the summit of Triglav' } },
-        { src: 'assets/athletes/jakub-vana/gallery-3.webp', alt: { cs: 'Jakub Váňa na divoké vodě', en: 'Jakub Váňa kayaking' } },
         { src: 'assets/athletes/jakub-vana/gallery-4.webp', alt: { cs: 'Výstup přes kamenné pole', en: 'Climbing across a boulder field' } },
+        { src: 'assets/athletes/jakub-vana/gallery-3.webp', pos: '50% 85%', alt: { cs: 'Jakub Váňa na divoké vodě', en: 'Jakub Váňa kayaking' } },
         { src: 'assets/athletes/jakub-vana/gallery-5.webp', alt: { cs: 'Na vrcholu Grossglockneru', en: 'On the summit of Grossglockner' } },
         { src: 'assets/athletes/jakub-vana/gallery-6.webp', alt: { cs: 'Na ferratě v Alpách', en: 'On a via ferrata in the Alps' } }
+      ]
+    },
+    {
+      slug: 'tomas-petrecek',
+      name: 'Tomáš Petreček',
+      accent: '#ff3b47',
+      sport: { cs: 'Výškové horolezectví', en: 'High-altitude mountaineering' },
+      tagline: { cs: 'Horolezec, závodník Adventure Race a hasič z Opavy. Dvě osmitisícovky v jedné expedici, s Kubou „Housem“ míří na K2.', en: 'Mountaineer, Adventure Race athlete and firefighter from Opava. Two eight-thousanders on one expedition – heading for K2 with Kuba “House”.' },
+      hero: { word: '8 068', background: 'assets/athletes/tomas-petrecek/hero.webp', cutout: 'assets/athletes/tomas-petrecek/cutout.webp' },
+      photo: 'assets/athletes/tomas-petrecek/portrait.webp',
+      cardPhoto: 'assets/athletes/tomas-petrecek/card.webp',
+      stats: [
+        { value: '2× 8 000', label: { cs: 'v jedné expedici · 2013', en: 'on one expedition · 2013' } },
+        { value: '5.', label: { cs: 'MS v Adventure Race · 2022', en: 'Adventure Race Worlds · 2022' } },
+        { value: '2010', label: { cs: 'start himálajské kariéry', en: 'start of his Himalayan career' } }
+      ],
+      story: {
+        title: { cs: 'Sport jako<br>životní styl.', en: 'Sport as<br>a way of life.' },
+        paragraphs: {
+          cs: [
+            'Jsem extrémní sportovec, horolezec a profesionální hasič z Opavy. Dlouhodobě se věnuji výškovému horolezectví, expedicím do nejvyšších hor světa a závodům Adventure Race, ve kterých reprezentuji Českou republiku na mezinárodní úrovni. Můj sportovní život stojí na všestrannosti: horská i silniční cyklistika, trailový běh, lezení, skialpinismus i pádlování.',
+            'Postupně mě začaly přitahovat stále náročnější vytrvalostní závody a aktivity, které kombinují fyzickou připravenost, psychickou odolnost a pohyb v přírodě. Svou himálajskou kariéru jsem zahájil v roce 2010. Nejvíc mě baví rozmanitost, svoboda a nepředvídatelnost prostředí – výzvy, u kterých dopředu nevím, jak dopadnou.',
+            'Zásadní byla expedice na Gasherbrum I v roce 2015, kdy jsme se s Markem Holečkem pokoušeli o prvovýstup jihozápadní stěnou alpským stylem a kvůli extrémním podmínkám strávili šest dní uvězněni ve výšce kolem 7 300 metrů. Naučila mě, že skutečná síla není jen ve schopnosti pokračovat, ale i ve schopnosti správně vyhodnotit situaci a přijmout těžké rozhodnutí.'
+          ],
+          en: [
+            'I’m an extreme athlete, mountaineer and professional firefighter from Opava. For years I’ve focused on high-altitude mountaineering, expeditions to the world’s highest mountains and Adventure Race, where I represent the Czech Republic internationally. My sporting life is built on versatility: mountain and road cycling, trail running, climbing, ski mountaineering and paddling.',
+            'Over time I was drawn to ever tougher endurance races and activities that combine physical fitness, mental resilience and moving through nature. I started my Himalayan career in 2010. What I enjoy most is the variety, the freedom and the unpredictability – challenges where I don’t know in advance how they’ll end.',
+            'A defining moment was the 2015 Gasherbrum I expedition, when Marek Holeček and I attempted a first ascent of the south-west face in alpine style and, due to extreme conditions, spent six days trapped at around 7,300 metres. It taught me that real strength lies not only in the ability to keep going, but also in reading the situation right and making the hard call.'
+          ]
+        },
+        quote: { cs: 'Věřím, že člověk má často mnohem větší možnosti, než si sám připouští.', en: 'I believe people are often capable of far more than they admit to themselves.' }
+      },
+      achievements: [
+        { value: '2× 8 000', icon: 'summit', title: { cs: 'Double Gasherbrum', en: 'Double Gasherbrum' }, detail: { cs: '2013 · Gasherbrum I (8 068 m) a Gasherbrum II (8 035 m) během jedné expedice', en: '2013 · Gasherbrum I (8,068 m) and Gasherbrum II (8,035 m) on one expedition' } },
+        { value: '1.', title: { cs: 'Světový pohár Adventure Race', en: 'Adventure Race World Cup' }, detail: { cs: 'Vítězství ve Světovém poháru', en: 'World Cup win' } },
+        { value: '4.', icon: 'finish', title: { cs: 'MS v Adventure Race', en: 'Adventure Race World Championships' }, detail: { cs: 'Réunion', en: 'Réunion' } },
+        { value: '5.', icon: 'finish', title: { cs: 'MS v Adventure Race', en: 'Adventure Race World Championships' }, detail: { cs: '2022 · Paraguay', en: '2022 · Paraguay' } },
+        { value: '1.', icon: 'streak', title: { cs: 'Mistr ČR v Adventure Race', en: 'Czech Adventure Race champion' }, detail: { cs: 'Několikanásobný mistr republiky', en: 'Multiple-time national champion' } },
+        { value: '1.', title: { cs: 'Beskydská sedmička', en: 'Beskydská sedmička' }, detail: { cs: 'Vítěz legendárního horského závodu', en: 'Winner of the legendary mountain race' } },
+        { value: '6 dní', icon: 'time', title: { cs: 'Gasherbrum I · JZ stěna', en: 'Gasherbrum I · SW face' }, detail: { cs: '2015 · s Markem Holečkem uvězněni ve výšce 7 300 m', en: '2015 · trapped with Marek Holeček at 7,300 m' } },
+        { value: '8 611 m', icon: 'flag', title: { cs: 'Expedice K2', en: 'K2 expedition' }, detail: { cs: '2019 · dále Nanga Parbat, Masherbrum a Muchu Chhish', en: '2019 · plus Nanga Parbat, Masherbrum and Muchu Chhish' } }
+      ],
+      goals: {
+        title: { cs: 'Projekt<br>2K2.', en: 'Project<br>2K2.' },
+        intro: { cs: 'Příběh, který nestojí jen na samotném výstupu na K2, ale na celé cestě k němu. Spojuje svět výškového horolezectví se světem digitální tvorby a mladší generace.', en: 'A story built not just on the K2 climb itself, but on the whole road to it. It connects high-altitude mountaineering with the world of digital creators and a younger generation.' },
+        items: [
+          { label: '2027–29', title: { cs: 'Projekt 2K2', en: 'Project 2K2' }, detail: { cs: 'S Kubou „Housem“ Váňou: přes 25 horských výprav a expedic a jako vyvrcholení pokus o K2 (8 611 m) bez doplňkového kyslíku. Tomáš je hlavním horolezeckým parťákem.', en: 'With Kuba “House” Váňa: more than 25 mountain trips and expeditions, culminating in an attempt on K2 (8,611 m) without supplemental oxygen. Tomáš is the lead climbing partner.' } },
+          { label: '2027', title: { cs: 'Adventure Race', en: 'Adventure Race' }, detail: { cs: 'Mezinárodní závody s týmem Black Hill mezi nejlepšími týmy světa.', en: 'International races with team Black Hill among the world’s best teams.' } },
+          { label: '2027', title: { cs: 'Hory a vytrvalost', en: 'Mountains and endurance' }, detail: { cs: 'Horolezecké výpravy, skialpinismus, cyklistické a běžecké výzvy.', en: 'Climbing trips, ski mountaineering, cycling and running challenges.' } }
+        ]
+      },
+      impact: {
+        title: { cs: 'Mimo<br>hory.', en: 'Beyond<br>the mountains.' },
+        intro: { cs: 'Můj život není postavený na jednom sportu nebo jedné expedici. Chci ukazovat i skutečnou cestu k vrcholům – přípravu, únavu, pochybnosti, neúspěchy i radost z překonávání překážek.', en: 'My life isn’t built on one sport or one expedition. I want to show the real road to the summits too – the preparation, fatigue, doubts, failures and the joy of overcoming obstacles.' },
+        items: [
+          { label: { cs: 'HASIČ', en: 'FIREFIGHTER' }, title: { cs: 'Profesionální hasič', en: 'Professional firefighter' }, detail: { cs: 'Rozhodování pod tlakem, odpovědnost a důvěra v tým – i mimo hory.', en: 'Decisions under pressure, responsibility and trust in the team – off the mountain too.' } },
+          { label: { cs: 'KNIHA', en: 'BOOK' }, title: { cs: 'Limitům vstříc', en: 'Limitům vstříc' }, detail: { cs: 'Kniha o světě extrémního sportu a dobrodružství.', en: 'A book about the world of extreme sport and adventure (in Czech).' } },
+          { label: { cs: 'MÉDIA', en: 'MEDIA' }, title: { cs: 'DVTV, FocusOn, TV Polar', en: 'DVTV, FocusOn, TV Polar' }, detail: { cs: 'Rozhovory a reportáže z expedic, pořad Přežít (FocusOn, prosinec 2026).', en: 'Interviews and expedition reports, the show Přežít (FocusOn, December 2026).' } }
+        ]
+      },
+      partnerOffer: {
+        text: { cs: 'Partnerům nabízím autentické propojení značky s reálným sportovním výkonem a zkušenostmi z extrémního prostředí. Chci reprezentovat značky, jejichž produkty skutečně používám a kterým důvěřuji.', en: 'I offer partners an authentic link between their brand and real performance in extreme environments. I want to represent brands whose products I actually use and trust.' },
+        items: {
+          cs: ['Testování produktů v extrémních podmínkách a odborná zpětná vazba', 'Foto a video obsah, reklamní a produktové kampaně', 'Sportovní a komunitní akce, mediální výstupy a rozhovory', 'Dlouhodobé ambasadorství značky', 'Přednášky o týmové spolupráci, krizovém rozhodování a zvládání stresu'],
+          en: ['Product testing in extreme conditions and expert feedback', 'Photo and video content, advertising and product campaigns', 'Sport and community events, media appearances and interviews', 'Long-term brand ambassadorship', 'Talks on teamwork, crisis decision-making and handling stress']
+        }
+      },
+      socials: [
+        { label: 'Web', url: 'https://www.tomaspetrecek.cz' },
+        { label: 'Instagram', url: 'https://www.instagram.com/tomaspetrecek' },
+        { label: 'Facebook', url: 'https://www.facebook.com/tomaspetrecek' },
+        { label: 'YouTube', url: 'https://www.youtube.com/c/tomaspetrecek' }
+      ],
+      partners: [
+        { name: 'Promat' }, { name: 'Suunto' }, { name: 'Salomon' }, { name: 'Petzl' }, { name: 'LEKI' }, { name: 'Oakley' }, { name: 'Assos' },
+        { name: 'ZP MV ČR' }, { name: 'Moravskoslezský kraj' }, { name: 'Statutární město Opava' }
+      ],
+      news: [
+        { date: '12. 12. 2026', title: { cs: 'Hang Up 2026 v ostravském Hangáru', en: 'Hang Up 2026 at Hangár Ostrava' }, text: { cs: '14 zdolaných boulderů z třiceti – nejvíc z naší party.', en: '14 of 30 boulders topped – the most in our crew.' }, url: '?event=hang-up-2026' }
+      ],
+      gallery: [
+        { src: 'assets/athletes/tomas-petrecek/gallery-1.webp', alt: { cs: 'Tomáš Petreček na vrcholu s horolezeckým parťákem', en: 'Tomáš Petreček on a summit with a climbing partner' } },
+        { src: 'assets/athletes/tomas-petrecek/gallery-2.webp', alt: { cs: 'Lezení v ledu', en: 'Ice climbing' } },
+        { src: 'assets/athletes/tomas-petrecek/gallery-3.webp', alt: { cs: 'MS v Adventure Race 2021, Španělsko', en: 'Adventure Race World Championships 2021, Spain' } },
+        { src: 'assets/athletes/tomas-petrecek/gallery-4.webp', alt: { cs: 'S týmem Black Hill na MS v Adventure Race v Paraguayi', en: 'With team Black Hill at the Adventure Race Worlds in Paraguay' } },
+        { src: 'assets/athletes/tomas-petrecek/gallery-5.webp', alt: { cs: 'Výstup ledovcem', en: 'Climbing a glacier' } },
+        { src: 'assets/athletes/tomas-petrecek/gallery-6.webp', alt: { cs: 'Bivak ve sněhové jeskyni', en: 'Bivouac in a snow cave' } }
       ]
     }
   ],
@@ -539,11 +630,12 @@ window.CONTENT = {
     { athlete: 'tomas-stverak', title: 'TOMÁŠ ŠTVERÁK' },
     { athlete: 'tereza-siruckova', title: 'TEREZA ŠIRŮČKOVÁ' },
     { athlete: 'barbora-zavodnik', title: 'BARBORA ZÁVODNÍK' },
-    { athlete: 'jakub-vana', title: 'JAKUB „HOUSE“ VÁŇA' }
+    { athlete: 'jakub-vana', title: 'JAKUB „HOUSE“ VÁŇA' },
+    { athlete: 'tomas-petrecek', title: 'TOMÁŠ PETREČEK' }
   ],
 
   /* Sportovci zobrazení na hlavní stránce v sekci „The Renegades“ (slugy, v tomto pořadí). */
-  homeAthletes: ['jana-svecova', 'patrik-vebr', 'tomas-stverak', 'tereza-siruckova', 'barbora-zavodnik', 'jakub-vana'],
+  homeAthletes: ['jana-svecova', 'patrik-vebr', 'tomas-stverak', 'tereza-siruckova', 'barbora-zavodnik', 'jakub-vana', 'tomas-petrecek'],
 
   /* ---------- ZNAČKA ----------
      logo        … soubor loga agentury (SVG). null = zobrazí se textový nápis PUSH RENEGADES.
@@ -602,7 +694,7 @@ window.CONTENT = {
     {
       slug: 'k2',
       featured: true,
-      athletes: ['jakub-vana'],
+      athletes: ['jakub-vana', 'tomas-petrecek'],
       draft: true,
       title: 'K2',
       kicker: { cs: 'Expedice', en: 'Expedition' },
@@ -632,7 +724,7 @@ window.CONTENT = {
       },
       timeline: {
         title: { cs: 'Cesta<br>na K2.', en: 'The road<br>to K2.' },
-        intro: { cs: 'Termíny a detaily expedice doplníme podle prezentace projektu.', en: 'Dates and expedition details will follow from the project presentation.' },
+        intro: { cs: 'Projekt 2K2 · 2027–2029: přes 25 horských výprav a expedic, systematická příprava a jako vyvrcholení pokus o výstup na K2 bez doplňkového kyslíku.', en: 'Project 2K2 · 2027–2029: more than 25 mountain trips and expeditions, systematic preparation and, as the culmination, an attempt on K2 without supplemental oxygen.' },
         items: [
           { label: { cs: 'FÁZE 01', en: 'PHASE 01' }, title: { cs: 'Příprava', en: 'Preparation' }, detail: { cs: 'Trénink, výběr týmu, logistika, vybavení a partneři.', en: 'Training, team selection, logistics, equipment and partners.' } },
           { label: { cs: 'FÁZE 02', en: 'PHASE 02' }, title: { cs: 'Aklimatizace', en: 'Acclimatisation' }, detail: { cs: 'Cesta do základního tábora a postupné zvykání na výšku.', en: 'The trek to base camp and gradual adaptation to altitude.' } },
@@ -642,7 +734,7 @@ window.CONTENT = {
       },
       team: [
         { name: 'Jakub Váňa', athlete: 'jakub-vana', role: { cs: 'Horolezec a youtuber', en: 'Mountaineer and YouTuber' }, detail: { cs: 'Herní youtuber (HouseBox), který vyměnil studio za hory. K2 je jeho velký sen.', en: 'A gaming YouTuber (HouseBox) who swapped the studio for the mountains. K2 is his big dream.' } },
-        { name: 'Tomáš Petreček', role: { cs: 'Horolezec', en: 'Mountaineer' }, detail: { cs: 'Profil doplníme.', en: 'Profile coming soon.' } }
+        { name: 'Tomáš Petreček', athlete: 'tomas-petrecek', role: { cs: 'Horolezec a hlavní parťák', en: 'Mountaineer and lead partner' }, detail: { cs: 'Výškový horolezec a závodník Adventure Race. Double Gasherbrum 2013, expedice na K2 v roce 2019.', en: 'High-altitude mountaineer and Adventure Race athlete. Double Gasherbrum 2013, K2 expedition in 2019.' } }
       ],
       offer: {
         text: { cs: 'Expedice na K2 je příběh, který lidé sledují od prvního tréninku až po návrat domů. Partnerům nabízíme místo přímo v něm, ne jen na reklamní ploše.', en: 'A K2 expedition is a story people follow from the first training session all the way home. We offer partners a place inside it, not just ad space.' },
@@ -794,8 +886,8 @@ window.CONTENT = {
       ],
       story: {
         title: { cs: 'Třicet boulderů.<br>Tři hodiny.', en: 'Thirty boulders.<br>Three hours.' },
-        photo: 'assets/events/hang-up-2026/group.webp',
-        photoAlt: { cs: 'Renegádi na závodech Hang Up v ostravském Hangáru', en: 'The renegades at Hang Up in Ostrava’s Hangár' },
+        photo: 'assets/events/hang-up-2026/story.webp',
+        photoAlt: { cs: 'Kuba „House“ Váňa a Tomáš Petreček v Hangáru', en: 'Kuba “House” Váňa and Tomáš Petreček at Hangár' },
         paragraphs: {
           cs: [
             'Hang Up je boulderový závod v ostravském Hangáru. Čtvrtý ročník 12. prosince 2026 přilákal přes tři sta šedesát závodníků, kteří měli tři hodiny na to, aby zdolali co nejvíc z třiceti boulderů.',
@@ -832,7 +924,7 @@ window.CONTENT = {
       },
       crewTitle: { cs: 'Renegádi<br>v Hangáru.', en: 'Renegades<br>in the hangar.' },
       crew: [
-        { name: 'Tomáš Petreček', photo: 'assets/events/hang-up-2026/crew-tomas.webp', accent: '#edff38', result: { cs: '14 / 30 boulderů', en: '14 / 30 boulders' }, role: { cs: 'Horolezec · tým K2', en: 'Mountaineer · K2 team' }, detail: { cs: 'Nejvíc zdolaných boulderů z naší party.', en: 'The most boulders topped in our crew.' } },
+        { athlete: 'tomas-petrecek', name: 'Tomáš Petreček', photo: 'assets/events/hang-up-2026/crew-tomas.webp', result: { cs: '14 / 30 boulderů', en: '14 / 30 boulders' }, detail: { cs: 'Nejvíc zdolaných boulderů z naší party.', en: 'The most boulders topped in our crew.' } },
         { athlete: 'jakub-vana', name: 'Jakub „House“ Váňa', photo: 'assets/events/hang-up-2026/crew-jakub.webp', result: { cs: '8 / 30 boulderů', en: '8 / 30 boulders' }, detail: { cs: 'Závodní premiéra.', en: 'Competition debut.' } },
         { athlete: 'jana-svecova', name: 'Jana Švecová', photo: 'assets/events/hang-up-2026/crew-jana.webp', result: { cs: 'Součást výpravy', en: 'Part of the crew' } },
         { athlete: 'barbora-zavodnik', name: 'Barbora Závodník', photo: 'assets/events/hang-up-2026/crew-barbora.webp', result: { cs: 'Součást výpravy', en: 'Part of the crew' } }
@@ -909,7 +1001,7 @@ window.CONTENT = {
       cs: 'Výkon je váš. Pozornost zařídíme my. Sportovní PR pro ty, kteří si svou cestu musí vydřít.',
       en: 'Your performance. Our push. Sports PR for those who earn every step of their own path.'
     },
-    heroDisciplines: 'BOULDERING / LEAD / MARATHON / ULTRA TRAIL',
+    heroDisciplines: 'BOULDERING / LEAD / MARATHON / TRAIL / ALPINISM',
     tape: ['WE PUSH RENEGADES ↗', 'PUBLIC RELATIONS × PERSONAL RECORDS', 'PUSH. PUSH. PUSH.'],
 
     stance: {

@@ -27,14 +27,14 @@ Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?pro
 
 - **Vizuál:** jen směr *RAW / Break the Frame* (tmavá `#171817` + acid žlutá `#edff38`, Barlow Condensed / DM Sans / IBM Plex Mono). Ostatní koncepty, palety a přepínače byly odstraněny – nevracet.
 - **Název:** Push Renegades (dříve „Pushing Renegades“ – přejmenováno 12/2026, repo a e-mailové domény zatím beze změny). „We Push Renegades“ jen občas jako claim. Je to sportovní PR agentura (s.r.o. ve vzniku).
-- **Sportovci:** Jana Švecová, Patrik Vebr, Tomáš Štverák, Tereza Širůčková, Barbora Závodník, Jakub „House“ Váňa (youtuber HouseBox, tým K2 – propojený s projektem `k2`). Další (Tomáš Petreček…) přidávat až s dodanými podklady. Agostino, Procházka, Ondra nejsou potvrzení – nezveřejňovat.
+- **Sportovci (7):** Jana Švecová, Patrik Vebr, Tomáš Štverák, Tereza Širůčková, Barbora Závodník, Jakub „House“ Váňa (youtuber HouseBox), Tomáš Petreček (výškové horolezectví, Adventure Race, hasič z Opavy). Jakub a Tomáš Petreček = tým K2 (projekt `k2`, v dotazníku „Projekt 2K2“, 2027–2029). Další přidávat až s dodanými podklady. Agostino, Procházka, Ondra nejsou potvrzení – nezveřejňovat.
 - **Akce** (`events` v content.js, `?event=<slug>`): stránka akce/závodu ze stejných prvků jako projekt (scéna, čísla, příběh, karty renegádů, video pás, galerie, kontakt). Fotky v `web/assets/events/<slug>/`. První: Hang Up 2026 (Hangár Ostrava, foto Petr Chodura).
 - **Adam Ondra:** s Push Renegades ho zatím nijak nepropojujeme – nepoužívat jeho fotky (na fotkách z Hangáru je na několika, ty jsou vyřazené), nezmiňovat ho v textech. Embed původního videa je v pořádku.
 - **Projekty** (K2, film Rekord, Tracking s Pavlem Paloncým) mají vlastní podstránky na šabloně profilu. Nové projekty jen přidat do `projects` v content.js.
 - **Partneři** jsou zvlášť pro agenturu (HP), pro každý projekt a pro každého sportovce – každý má jiná loga. Pravidla pro dodávání log jsou v README (SVG, průhledné, bez podkladu; web je zobrazuje jednobarevně bíle a dorovnává velikost podle poměru stran). Mixit, Alza, HUDY, Leki, Česká spořitelna, Shoptet jsou zatím jen záměry – nezobrazovat jejich loga bez podpisu.
 - **Mockupy:** neověřené texty a loga mají `draft: true` → štítek MOCKUP (`brand.showDrafts`). Nevymýšlet fakta o skutečných lidech; mockup psát obecně.
 - **Design je hotový** – nové sekce skládat z existujících prvků (scéna, karty, časová osa, žlutý blok Pro partnery), nepřestavovat.
-- **Barva sportovce** (`accent` v content.js) se použije na jeho profilu a kartě: Jana `#ff4fa0`, Patrik `#ffd400`, Tomáš `#ff6a1a`, Tereza `#4fc8ff`, Barbora `#2ee6a8`, Jakub `#a98bff`. Karusel na hlavní stránce zůstává žlutý.
+- **Barva sportovce** (`accent` v content.js) se použije na jeho profilu a kartě: Jana `#ff4fa0`, Patrik `#ffd400`, Tomáš `#ff6a1a`, Tereza `#4fc8ff`, Barbora `#2ee6a8`, Jakub `#a98bff`, Tomáš Petreček `#ff3b47`. Karusel na hlavní stránce zůstává žlutý.
 - **Kontakty:** na web nedávat osobní telefony ani e-maily sportovců/manažerů. Poptávky jdou přes formulář agentury (předvyplní jméno sportovce).
 - **Profil sportovce** = scéna jako na HP (výřez postavy + velké slovo v barvě sportovce + prach), pod ní čísla (časomíra), Moje cesta (velká fotka vlevo, text vpravo), Úspěchy (karty s ikonami), Cíle, případně Mimo závody (charita), Pro partnery (zkrácená obchodní sekce), galerie 6 fotek, kontakt. Sekce bez dat se nezobrazí.
 - **Postavy ve scéně nesmí přesahovat rám fotky** (uživatel výslovně nechce). `.depth-stage { overflow: hidden }`, slidy jsou ploché (`transform-style: flat`), pořadí vrstev řídí z-index. Nevracet 3D `translateZ` – na mobilu pak postava překrývala text a na desktopu se ořezávala jména.
@@ -43,12 +43,18 @@ Podstránky přes URL: `?page=athletes`, `?page=media`, `?athlete=<slug>`, `?pro
 
 ## Jak na běžné změny
 
+- **Mřížka karet sportovců:** 4, 5 a 7 karet mají na desktopu vlastní rozložení (7 = 4 nahoře + 3 větší dole); na tabletu/mobilu se osamocená karta v posledním řádku vycentruje. Při 8+ sportovcích zkontrolovat.
+- **Galerie:** 1. a 4. fotka mají vysoké políčko → tam fotky na výšku. Jen fotky na šířku → `galleryLayout: 'wide'` (3 × 2). Výřez jednotlivé fotky `pos: '50% 85%'`. Výchozí ořez všech fotek drží horní část (`object-position: 50% 28%` v style.css), aby nebyly useknuté obličeje.
+- **Meta tagy / sdílení:** výchozí v `web/index.html` (OG obrázek `assets/og.jpg` 1200×630, favicon `favicon.png`, `apple-touch-icon.png`, `icon-512.png`); per stránka je přepisuje `setMeta()` v app.js (popis z taglinu, obrázek z hero pozadí, canonical, hreflang). Po přidání sportovce/projektu/akce spustit `node tools/sitemap.js`. Při přechodu na vlastní doménu změnit adresu v index.html, robots.txt a tools/sitemap.js (robots.txt platí až v kořeni domény).
+
 - **Vyměnit fotku:** převést `python tools/optimize-images.py foto.jpg`, uložit pod stejným názvem do `web/assets/athletes/<slug>/`.
 - **Výřez postavy (cutout):** z prezentací v PDF jdou vytáhnout hotové výřezy (PyMuPDF, obrázky se smask); z běžné fotky odstranit pozadí přes `rembg` (model `isnet-general-use`). Výřez useknutý v pase je OK – postava sedí na spodní hraně rámu.
 - **Nový sportovec:** zkopírovat blok v `athletes` (content.js), nová složka s fotkami, přidat do `homeAthletes`, případně do `featured`.
 - **Ověření vzhledu:** Claude in Chrome nebývá připojený → headless Chrome přes DevTools protokol (screenshoty desktop 1440 px a mobil 390 px). Headless vykresluje pomalu – animace (reveal, prach) na snímcích občas nejsou doběhlé, to není chyba.
 
 ## Otevřené úkoly
+
+- Tomáš Petreček: loga partnerů (Promat, Suunto, Salomon, Petzl, LEKI, Oakley, Assos, ZP MV ČR, MSK, Opava – zatím jen názvy), statistiky sítí (dodá), práva k fotkám (AR World Championship – Guillermo Gutierrez, Speedy_px; ostatní neznámí autoři).
 
 - Hang Up 2026: ke schválení Honzou. Datum 12. 12. 2026 potvrzeno. Ověřit výsledky 14 a 8 boulderů, práva k fotkám Petra Chodury, souhlas Tomáše se zveřejněním. Na fotkách: Tomáš Petreček = tmavé vlasy, tričko „Moves are easy“ (potvrdit); plešatý v „I hate toe hooks“ = Honza Verner. Příjmení Barbory: web má „Závodník“, zadání „Závodníková“.
 

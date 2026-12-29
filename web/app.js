@@ -36,7 +36,7 @@ const currentUrl = () => athlete >= 0 ? url(athlete) : project >= 0 ? projectUrl
 const link = u => u && u.startsWith('?') ? `?lang=${lang}&${u.slice(1)}` : u;
 // Štítek MOCKUP u položek s draft: true (vypíná brand.showDrafts v content.js).
 const draftTag = o => o && o.draft && C.brand && C.brand.showDrafts ? '<span class="draft-tag">MOCKUP</span>' : '';
-const img = (src, alt, loading = 'lazy', cls = '') => `<img src="${src}" alt="${alt}" loading="${loading}"${cls ? ` class="${cls}"` : ''}>`;
+const img = (src, alt, loading = 'lazy', cls = '', pos = '') => `<img src="${src}" alt="${alt}" loading="${loading}"${cls ? ` class="${cls}"` : ''}${pos ? ` style="object-position:${pos}"` : ''}>`;
 const button = (text, href, ghost = false) => `<a class="button ${ghost ? 'ghost' : ''}" href="${href}">${text}<span aria-hidden="true">↗</span></a>`;
 const anyIllustrative = list => list.some(a => a.illustrative);
 
@@ -338,7 +338,7 @@ function eventPage(k) {
   const video = ev.video ? filmBand({ eyebrow: { cs: 'Video', en: 'Video' }, ...ev.video }, 'event') : '';
   const gallery = has(ev.gallery) ? `<section class="section">
     <div class="section-head"><div><span class="eyebrow">${num()} / ${t('Fotky', 'Photos')}</span><h2>${t('Z Hangáru.', 'From the hangar.')}</h2></div>${ev.photoCredit ? `<p class="photo-credit">${t('Foto', 'Photo')}: ${ev.photoCredit}</p>` : ''}</div>
-    <div class="gallery">${ev.gallery.map(g => `<button data-action="photo" data-src="${g.src}" data-alt="${L(g.alt) || ''}" aria-label="${t('Zvětšit fotografii', 'Enlarge photograph')}">${img(g.src, L(g.alt) || '')}</button>`).join('')}</div>
+    <div class="gallery">${ev.gallery.map(g => `<button data-action="photo" data-src="${g.src}" data-alt="${L(g.alt) || ''}" aria-label="${t('Zvětšit fotografii', 'Enlarge photograph')}">${img(g.src, L(g.alt) || '', 'lazy', '', g.pos)}</button>`).join('')}</div>
   </section>` : '';
   const nextProject = ev.next ? projects.findIndex(p => p.slug === ev.next) : -1;
   return `<div class="athlete-profile project-page event-page"${ev.accent ? ` style="--accent:${ev.accent}"` : ''}>
@@ -481,9 +481,9 @@ function profile(i) {
   const tiles = (a.video ? [{ video: true }] : []).concat(a.gallery || []);
   const gallery = has(tiles) ? `<section class="section">
     <div class="section-head"><div><span class="eyebrow">${num()} / ${t('Z terénu', 'From the field')}</span><h2>${t('Blíž skutečnosti.', 'Closer to the real thing.')}</h2></div></div>
-    <div class="gallery">${tiles.map(g => g.video
+    <div class="gallery${a.galleryLayout === 'wide' ? ' gallery-wide' : ''}">${tiles.map(g => g.video
       ? `<button data-action="video" aria-label="${t('Přehrát video', 'Play video')}">${img(a.gallery && a.gallery[0] ? a.gallery[0].src : a.photo, '')}<span class="play">▷</span></button>`
-      : `<button data-action="photo" data-src="${g.src}" data-alt="${L(g.alt) || ''}" aria-label="${t('Zvětšit fotografii', 'Enlarge photograph')}">${img(g.src, L(g.alt) || '')}</button>`).join('')}</div>
+      : `<button data-action="photo" data-src="${g.src}" data-alt="${L(g.alt) || ''}" aria-label="${t('Zvětšit fotografii', 'Enlarge photograph')}">${img(g.src, L(g.alt) || '', 'lazy', '', g.pos)}</button>`).join('')}</div>
   </section>` : '';
 
   const news = has(a.news) ? newsSection(a.news, `${num()} / ${t('Aktuality', 'News')}`) : '';
@@ -565,12 +565,57 @@ function footer() {
   </footer>`;
 }
 
+/* ---------- meta tagy (popis, náhled pro sdílení, kanonická adresa) ----------
+   Výchozí hodnoty jsou v index.html (pro sítě, které nespouštějí JavaScript). Tady se přepíší podle stránky. */
+function setMeta() {
+  const base = location.origin + location.pathname;
+  const abs = src => src ? new URL(src, base).href : '';
+  const strip = html => String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const def = {
+    desc: t('Push Renegades – sportovní PR agentura. Příběhy sportovců, kteří jdou vlastní cestou, a partnerství se značkami.', 'Push Renegades – a sports PR agency. Stories of athletes who take their own path, and partnerships with brands.'),
+    image: (C.brand && C.brand.ogImage) || 'assets/og.jpg'
+  };
+  let desc = def.desc, image = def.image;
+  if (athlete >= 0) { const a = athletes[athlete]; desc = `${a.name}${a.sport ? ' – ' + L(a.sport) : ''}. ${L(a.tagline) || ''}`; image = (a.hero && a.hero.background) || a.photo; }
+  else if (project >= 0) { const p = projects[project]; desc = `${p.title} – ${L(p.kicker) || ''}. ${L(p.tagline) || ''}`; image = (p.hero && p.hero.background) || image; }
+  else if (event >= 0) { const ev = events[event]; desc = `${ev.title} – ${L(ev.kicker) || ''}. ${L(ev.tagline) || ''}`; image = (ev.hero && ev.hero.background) || image; }
+  else if (page === 'athletes') desc = t(`Sportovci Push Renegades: ${athletes.map(a => a.name).join(', ')}.`, `Push Renegades athletes: ${athletes.map(a => a.name).join(', ')}.`);
+  else if (page === 'media') desc = t('Pro média: tiskové zprávy, fotky a kontakty Push Renegades.', 'Press: press releases, photos and contacts of Push Renegades.');
+  desc = strip(desc).slice(0, 300);
+  const pageHref = new URL(currentUrl(), base).href;
+  const set = (attr, key, value) => {
+    let el = document.head.querySelector(`meta[${attr}="${key}"]`);
+    if (!el) { el = document.createElement('meta'); el.setAttribute(attr, key); document.head.appendChild(el); }
+    el.setAttribute('content', value);
+  };
+  const link = (rel, href, hreflang) => {
+    const sel = `link[rel="${rel}"]${hreflang ? `[hreflang="${hreflang}"]` : ''}`;
+    let el = document.head.querySelector(sel);
+    if (!el) { el = document.createElement('link'); el.rel = rel; if (hreflang) el.hreflang = hreflang; document.head.appendChild(el); }
+    el.href = href;
+  };
+  set('name', 'description', desc);
+  set('property', 'og:title', document.title);
+  set('property', 'og:description', desc);
+  set('property', 'og:image', abs(image));
+  set('property', 'og:url', pageHref);
+  set('property', 'og:locale', lang === 'en' ? 'en_US' : 'cs_CZ');
+  set('name', 'twitter:title', document.title);
+  set('name', 'twitter:description', desc);
+  set('name', 'twitter:image', abs(image));
+  link('canonical', pageHref);
+  const other = new URL(pageHref);
+  other.searchParams.set('lang', 'cs'); link('alternate', other.href, 'cs');
+  other.searchParams.set('lang', 'en'); link('alternate', other.href, 'en');
+}
+
 /* ---------- vykreslení ---------- */
 function render() {
   cleanupMotion();
   document.body.classList.toggle('motion-off', motionOff);
   document.documentElement.lang = lang;
   document.title = `${athlete >= 0 ? athletes[athlete].name + ' — ' : project >= 0 ? projects[project].title + ' — ' : event >= 0 ? events[event].title + ' — ' : page === 'athletes' ? t('Sportovci — ', 'Athletes — ') : page === 'media' ? t('Média — ', 'Press — ') : ''}Push Renegades`;
+  setMeta();
   const main = numbered(athlete >= 0 ? profile(athlete) : project >= 0 ? projectPage(project) : event >= 0 ? eventPage(event) : page === 'athletes' ? rosterPage() : page === 'media' && C.media ? mediaPage() : home());
   document.getElementById('app').innerHTML = nav() + `<main>${main}</main>` + footer();
   initLogos();

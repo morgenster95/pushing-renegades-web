@@ -1,0 +1,12 @@
+{
+  "name": "Push Renegades",
+  "short_name": "Push Renegades",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#171817",
+  "theme_color": "#171817",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

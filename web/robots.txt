@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://morgenster95.github.io/pushing-renegades-web/sitemap.xml
