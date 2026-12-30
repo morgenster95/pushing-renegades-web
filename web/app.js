@@ -67,7 +67,7 @@ function sceneLayers(sc, alt, loading = 'eager') {
       <div class="scene-fog" aria-hidden="true"><i></i><i></i></div>
       <div class="scene-lines" aria-hidden="true"></div>
       <div class="scene-word" aria-hidden="true">${sc.word || ''}</div>
-      ${sc.cutout ? `<div class="scene-figure">${img(sc.cutout, alt, loading)}</div>` : ''}
+      ${sc.cutout ? `<div class="scene-figure${sc.figure === 'wide' ? ' is-wide' : ''}">${img(sc.cutout, alt, loading)}</div>` : ''}
       <div class="scene-grit" aria-hidden="true"></div>`;
 }
 

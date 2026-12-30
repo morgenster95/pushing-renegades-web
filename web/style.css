@@ -3287,3 +3287,16 @@ footer.site-footer {
 @media (max-width: 600px) {
   .gallery.gallery-wide { grid-template-columns: 1fr 1fr; }
 }
+
+/* Široký výřez postavy (hero.figure: 'wide', např. ruce nad hlavou): na mobilu smí do stran za rám,
+   aby postava nebyla malá a obličej nezakrylo jméno. Rám ji ořízne (overflow: hidden). */
+@media (max-width: 600px) {
+  .cinematic .scene-figure.is-wide,
+  .profile-stage .scene-figure.is-wide {
+    left: -22%;
+    right: -22%;
+  }
+  .profile-stage .scene-figure.is-wide {
+    bottom: 40%;
+  }
+}

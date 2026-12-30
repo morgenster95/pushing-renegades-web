@@ -19,7 +19,7 @@ window.CONTENT = {
      accent     … barva sportovce (zvýraznění na jeho profilu), např. '#ff4fa0'
      sport      … disciplína, { cs, en }
      tagline    … krátký podtitulek na profilu, { cs, en }
-     hero       … scéna v úvodu profilu i v karuselu: { word: velké slovo, background: pozadí, cutout: výřez postavy }
+     hero       … scéna v úvodu profilu i v karuselu: { word: velké slovo, background: pozadí, cutout: výřez postavy, figure: 'wide' = široký výřez (na mobilu smí za okraje rámu) }
      photo      … portrét (na profilu v sekci Moje cesta)
      cardPhoto  … fotka na kartu v seznamu (na výšku 3:4)
      illustrative … true = fotka je jen ilustrační (zobrazí se upozornění)
@@ -537,7 +537,7 @@ window.CONTENT = {
       accent: '#ff3b47',
       sport: { cs: 'Výškové horolezectví', en: 'High-altitude mountaineering' },
       tagline: { cs: 'Horolezec, závodník Adventure Race a hasič z Opavy. Dvě osmitisícovky v jedné expedici, s Kubou „Housem“ míří na K2.', en: 'Mountaineer, Adventure Race athlete and firefighter from Opava. Two eight-thousanders on one expedition – heading for K2 with Kuba “House”.' },
-      hero: { word: '8 068', background: 'assets/athletes/tomas-petrecek/hero.webp', cutout: 'assets/athletes/tomas-petrecek/cutout.webp' },
+      hero: { word: '8 068', background: 'assets/athletes/tomas-petrecek/hero.webp', cutout: 'assets/athletes/tomas-petrecek/cutout.webp', figure: 'wide' },
       photo: 'assets/athletes/tomas-petrecek/portrait.webp',
       cardPhoto: 'assets/athletes/tomas-petrecek/card.webp',
       stats: [
