@@ -537,7 +537,7 @@ window.CONTENT = {
       accent: '#ff3b47',
       sport: { cs: 'Výškové horolezectví', en: 'High-altitude mountaineering' },
       tagline: { cs: 'Horolezec, závodník Adventure Race a hasič z Opavy. Dvě osmitisícovky v jedné expedici, s Kubou „Housem“ míří na K2.', en: 'Mountaineer, Adventure Race athlete and firefighter from Opava. Two eight-thousanders on one expedition – heading for K2 with Kuba “House”.' },
-      hero: { word: '8 068', background: 'assets/athletes/tomas-petrecek/hero.webp', cutout: 'assets/athletes/tomas-petrecek/cutout.webp', figure: 'wide' },
+      hero: { word: '8 068', background: 'assets/athletes/tomas-petrecek/hero.webp', cutout: 'assets/athletes/tomas-petrecek/cutout.webp' },
       photo: 'assets/athletes/tomas-petrecek/portrait.webp',
       cardPhoto: 'assets/athletes/tomas-petrecek/card.webp',
       stats: [
